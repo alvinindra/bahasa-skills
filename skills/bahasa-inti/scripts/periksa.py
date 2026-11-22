@@ -18,7 +18,9 @@ bisa dibungkus backtick. Skrip ini hanya mengenali pola yang tampak dari kata
 dan tanda baca. Spesifisitas, dasar klaim, dan ketepatan ragam tetap harus dibaca
 sendiri: nol temuan tidak berarti teks sudah baik.
 
-Hanya memakai pustaka standar Python 3.8+.
+Hanya memakai pustaka standar Python 3.8+. Skrip ini hanya membaca berkas yang
+disebut (atau stdin) dan mencetak temuan: tanpa akses jaringan, tanpa menulis
+berkas, dan tanpa mengeksekusi isi teks yang diperiksa.
 """
 
 import argparse

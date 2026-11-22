@@ -16,7 +16,6 @@ Dipakai untuk: bahasa-seo (perilaku pencarian, intent, on-page, helpful content)
 - https://www.dewaweb.com/blog/pengertian-long-tail-keyword/ [S]
 - https://www.dailyseo.id/keyword-research/apa-itu-long-tail-keyword-bagaimana-cara-mengoptimalkannya/ [S]
 - https://www.dailyseo.id/keyword-research/google-autocomplete/ [S] · autocomplete sebagai alat verifikasi diksi gratis
-- https://redcomm.co.id/knowledges/keuntungan-long-tail-keywords [S]
 - https://www.belajarlagi.id/post/long-tail-keyword [S]
 
 ## SEO: on-page & featured snippet
@@ -25,7 +24,6 @@ Dipakai untuk: bahasa-seo (perilaku pencarian, intent, on-page, helpful content)
 - https://lettercounter.org/blog/title-tag-length-seo-guide/ [S]
 - https://lettercounter.org/blog/meta-description-length-seo-guide/ [S] · meta 120-158 karakter; ±120 aman di ponsel
 - https://www.wscubetech.com/blog/meta-title-description-length/ [S]
-- https://badoystudio.com/jumlah-karakter-meta-description-seo/ [S]
 - https://roota.id/struktur-artikel-seo-h1-h2-h3-ranking-google/ [S]
 - https://www.sentradayatalenta.com/optimasi-heading-h1-h2-h3-untuk-seo-cara-penggunaan-heading-yang-tepat/ [S]
 - https://resolusiweb.com/post/panduan-struktur-heading-h1-h2-h3-untuk-artikel-seo-friendly/ [S]

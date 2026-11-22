@@ -30,7 +30,6 @@ Dipakai untuk: bahasa-marketing (sapaan/register, konvensi platform, CTA, aturan
 ## Konvensi platform media sosial
 
 - https://latihid.medium.com/tone-of-voice-di-setiap-media-sosial-itu-gimana-sih-5bd033b6519c [S] · gradien nada per platform; Twitter Triangle (fun/help/inform)
-- https://redcomm.co.id/knowledges/tips-menulis-instagram-caption [S] · ±125 karakter sebelum "more"
 - https://tekno.kompas.com/read/2025/12/19/16050007/instagram-batasi-jumlah-hashtag-dalam-satu-posting [S] · Instagram membatasi 5 hashtag per unggahan dan Reels sejak Desember 2025 (pengumuman Adam Mosseri); menyebut TikTok menerapkan batas serupa sejak Agustus 2025 (riset November 2026)
 - https://www.digitaltrends.com/social-media/instagram-now-limits-you-to-five-hashtags-per-post/ [S] · laporan yang sama, mengutip Mosseri: "a few specific tags actually perform better than a long list of generic ones"
 - https://mtarget.co/blog/tips-membuat-caption-instagram/ [S]

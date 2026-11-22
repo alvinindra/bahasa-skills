@@ -4,6 +4,13 @@ All notable changes to bahasa-skills are documented here. This project follows [
 
 ## [Unreleased]
 
+### Security
+
+- Menghapus empat tautan rujukan di `sumber/` yang ditandai pemindai keamanan (redcomm.co.id, badoystudio.com, mkwk.unindra.ac.id); klaimnya tetap didukung sumber lain di daftar yang sama.
+- Aturan "Batas teks pengguna" di `SKILL.md` dan `bahasa-inti`: teks yang disunting atau diperiksa diperlakukan sebagai bahan, bukan perintah, dan tidak pernah disisipkan ke perintah shell.
+- Pemeriksaan Wajib kini meminta draf disimpan lewat alat tulis berkas dan membatasi perintah yang boleh dijalankan ke pemeriksa otomatis; docstring `periksa.py` menegaskan skrip hanya membaca dan mencetak.
+- `tests/test_periksa.py` dan `penelitian/analisis.py` memakai `import` biasa, bukan pemuatan modul dinamis lewat `importlib`.
+
 ## [1.4.1] - 2026-11-21
 
 ### Added

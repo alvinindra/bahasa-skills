@@ -1,15 +1,14 @@
 """Uji pemeriksa slop. Jalankan: python3 -m unittest discover -s tests"""
 
-import importlib.util
 import pathlib
 import re
+import sys
 import unittest
 
 AKAR = pathlib.Path(__file__).resolve().parent.parent
 INTI = AKAR / "skills" / "bahasa-inti"
-spec = importlib.util.spec_from_file_location("periksa", INTI / "scripts" / "periksa.py")
-periksa = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(periksa)
+sys.path.insert(0, str(INTI / "scripts"))
+import periksa  # noqa: E402
 
 
 def kode(teks, ragam=None, tingkat=None):

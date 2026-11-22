@@ -57,7 +57,6 @@ Dicek langsung ke KBBI VI Daring pada 21 November 2026:
 - https://tirto.id/cara-penulisan-angka-dan-bilangan-yang-benar-menurut-eyd-v-gAj4 [S]
 - https://penerbitkolofon.com/penggunaan-di-yang-benar-sesuai-puebi-eyd/ [S]
 - https://balaibahasajateng.kemdikbud.go.id/2014/11/penulisan-bentuk-gabung/ [P]
-- https://mkwk.unindra.ac.id/materi/media/p4.pdf [A] · materi EYD V (huruf, tanda baca, penulisan kata)
 - https://rri.co.id/malinau/berita-foto/11194/mana-penulisan-yang-benar-maha-esa-atau-mahaesa [S]
 - https://ahmadbinhanbal.com/cara-penulisan-kata-maha-untuk-nama-dan-sifat-tuhan-pada-eyd-edisi-v/ [S]
 

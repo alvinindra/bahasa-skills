@@ -10,7 +10,6 @@ v1.4.0 (data/periksa_v1_4_0.py), supaya hasil bisa diulang walau skrip di
 skills/ berubah.
 """
 
-import importlib.util
 import itertools
 import json
 import math
@@ -27,10 +26,9 @@ BENIH = 20261121
 
 
 def muat_pemeriksa():
-    spec = importlib.util.spec_from_file_location("periksa", DATA / "periksa_v1_4_0.py")
-    mod = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(mod)
-    return mod
+    sys.path.insert(0, str(DATA))
+    import periksa_v1_4_0
+    return periksa_v1_4_0
 
 
 def muat_prompt():
