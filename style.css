@@ -257,10 +257,14 @@ h1 .ink { top: 103%; height: 26%; width: 101%; left: 1%; }
 [aria-controls="seo"], #seo { --tab-color: var(--color-rose); }
 [aria-controls="riset"], #riset { --tab-color: var(--color-desk); }
 .folio { position: relative; }
-.js .folio { display: grid; grid-template-columns: minmax(0, 1fr); }
-.js .sheet { grid-area: 1 / 1; }
-/* Reserve the tallest sheet so the pager stays under the user's thumb. */
-.js .sheet[hidden] { display: grid !important; visibility: hidden; }
+.js .folio {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  border-radius: 0 16px 16px;
+  transition: background-color var(--dur-short) var(--ease-out);
+}
+.js .sheet { grid-area: 1 / 1; background-color: transparent; }
+.folio.measuring .sheet[hidden] { display: grid !important; visibility: hidden; }
 .sheet {
   display: grid;
   grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
@@ -482,7 +486,8 @@ html:not(.js) .sheet { margin-bottom: var(--space-md); }
   .folders button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--color-ink); text-decoration: none; }
   .switches button { font-size: var(--text-sm); padding-inline: var(--space-xs); }
   .sheet { display: flex; flex-direction: column; padding: var(--space-lg); border-radius: 12px; gap: var(--space-lg); }
-  .js .sheet[hidden] { display: flex !important; }
+  .js .folio { border-radius: 12px; }
+  .folio.measuring .sheet[hidden] { display: flex !important; }
   .brief { display: block; }
   .brief p { margin-bottom: var(--space-xs); }
   .brief .copy { margin: 0 var(--space-sm) 0 0; }
