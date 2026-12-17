@@ -4,6 +4,16 @@ All notable changes to bahasa-skills are documented here. This project follows [
 
 ## [Unreleased]
 
+## [1.5.1] - 2026-12-17
+
+### Added
+
+- [Situs bahasa-skills](pratinjau/README.md) dengan lima contoh bertema kopi, tiga perbandingan suntingan, dan pilihan pemasangan untuk Codex, Antigravity, Claude Code, OpenCode, Skills CLI, serta klon Git. Contoh bersifat ilustratif dan bisa dicoba tanpa mengirim naskah ke layanan AI.
+
+### Fixed
+
+- Petunjuk pemasangan global Antigravity kini menggunakan `~/.gemini/config/skills/` sesuai dokumentasi terbaru. Isi lima skill dan perilaku pemeriksa tidak berubah.
+
 ## [1.5.0] - 2026-12-17
 
 ### Added

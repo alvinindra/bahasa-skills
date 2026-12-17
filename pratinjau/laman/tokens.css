@@ -1,0 +1,38 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display: clamp(3rem, 7.45vw, 7rem);
+  --text-section: clamp(2.75rem, 5vw, 5rem);
+  --text-title: clamp(1.5rem, 2.2vw, 2.25rem);
+  --text-lead: clamp(1.125rem, .45vw + .9rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1512px; --gutter: clamp(40px, 6.6vw, 100px); --gap-columns: 32px;
+  --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --color-paper: oklch(98.8% .004 90);
+  --color-desk: oklch(96.8% .008 96);
+  --color-ink: oklch(21% .015 257);
+  --color-ink-2: oklch(34% .017 253);
+  --color-muted: oklch(47% .016 259);
+  --color-rule: oklch(85% .009 233);
+  --color-accent: oklch(48% .245 264);
+  --color-deep: oklch(37% .198 263);
+  --color-accent-ink: oklch(99% .005 257);
+  --color-focus: var(--color-accent);
+  --color-selection: oklch(89% .059 259);
+  --color-error: oklch(45% .164 33);
+  --color-promo: oklch(91.8% .134 99);
+  --color-promo-ink: oklch(29% .105 31);
+  --color-mint: oklch(91% .063 161);
+  --color-rose: oklch(91% .04 30);
+  --color-ghost: oklch(96% .023 263);
+  --shade: oklch(23% .027 262 / .095);
+  --soft-shade: oklch(23% .027 262 / .045);
+  --sun: oklch(99% .01 87 / .47);
+  --font-display: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --font-body: "Rethink Sans", "Segoe UI", sans-serif;
+  --font-code: "Cascadia Mono", Consolas, monospace;
+  --space-unit: 32px;
+  --radius: 8px;
+  --tracking-display: -.046em;
+}

@@ -8,6 +8,8 @@ Paket untuk menulis, menyunting, meringkas, menerjemahkan, dan memeriksa naskah 
 
 Repo: https://github.com/alvinindra/bahasa-skills
 
+[Situs interaktif](pratinjau/README.md) berisi contoh untuk lima jenis tulisan dan perintah pemasangan untuk tiap agen.
+
 ## Coba dengan satu permintaan
 
 > Benerin ejaannya aja, jangan ubah nada chat ini: "Kamu pilih yang mana? Aku bisa bantu mengkonfirmasi jadwalnya. Kapanpun kamu siap, kabari aku disini, ya."
@@ -56,14 +58,16 @@ Lalu di sesi Claude Code jalankan `/plugin install bahasa-skills@bahasa-skills`.
 
 - *Global (tersedia untuk semua proyek di komputer):*
   ```bash
-  mkdir -p "$HOME/.gemini/antigravity/skills"
-  git clone https://github.com/alvinindra/bahasa-skills.git "$HOME/.gemini/antigravity/skills/bahasa-skills"
+  mkdir -p "$HOME/.gemini/config/skills"
+  git clone https://github.com/alvinindra/bahasa-skills.git "$HOME/.gemini/config/skills/bahasa-skills"
   ```
 - *Khusus proyek (workspace):*
   ```bash
   mkdir -p .agents/skills
   git clone https://github.com/alvinindra/bahasa-skills.git .agents/skills/bahasa-skills
   ```
+
+Lokasi global mengikuti [dokumentasi Antigravity](https://antigravity.google/docs/skills/). Jika paket sudah terpasang di `~/.gemini/antigravity/skills/` dan terbaca oleh Antigravity IDE, tidak perlu memasangnya dua kali.
 
 **Codex: instalasi global.** Codex menemukan `SKILL.md` di bawah `~/.agents/skills/`. Klon repo di sana agar pemandu dan skill kategori tersedia:
 
@@ -134,6 +138,7 @@ bahasa-skills/
 ├── SKILL.md                  # pemandu arah (router) untuk semua tugas bahasa Indonesia
 ├── .claude-plugin/           # manifest plugin & marketplace
 ├── assets/                   # thumbnail repo
+├── pratinjau/laman/          # situs statis dan contoh interaktif
 ├── skills/
 │   ├── bahasa-inti/          # SKILL.md + references/ + scripts/periksa.py
 │   ├── bahasa-marketing/     # SKILL.md + references/ (media sosial, copywriting)
