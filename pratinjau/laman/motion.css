@@ -1,0 +1,141 @@
+/* Each scene has two beats: set down the cup, then finish the proof. */
+@keyframes set-down {
+  from { transform: translate(var(--slide), -9%) rotate(var(--turn)) scale(1.09); opacity: 0; }
+  25% { opacity: 1; }
+  72% { transform: translate(0, 0) rotate(0) scale(1); }
+  84% { transform: rotate(calc(var(--turn) * -.05)); }
+  to { transform: none; }
+}
+@keyframes typeset {
+  from { opacity: .67; transform: translate(-.14em, .12em) rotate(-.65deg); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes separate {
+  from { transform: translateX(-.312em); }
+}
+@keyframes bracket {
+  from { transform: scaleX(0); }
+}
+@keyframes draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+@keyframes sweep {
+  from { transform: scaleX(0); }
+}
+@keyframes reveal {
+  from { clip-path: inset(0 0 100%); }
+}
+@keyframes confirm {
+  from { opacity: 0; transform: translateY(8px); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .animated .replay { display: block; }
+  .intro { --slide: 22%; --turn: 24deg; --edit-at: 480ms; --ink-at: 730ms; }
+  .close { --slide: -30%; --turn: -32deg; --edit-at: 540ms; --ink-at: 380ms; }
+  .perform .saucer { animation: set-down 880ms cubic-bezier(.2,.68,.24,1) backwards; }
+  .perform :is(h1, p):not(.touched) .line {
+    transform-origin: left center;
+    animation: typeset 540ms var(--ease-out) backwards;
+  }
+  .perform :is(h1, p):not(.touched) .line + .line { animation-delay: 105ms; }
+  .perform :is(h1, p):not(.touched) .rest {
+    animation: separate 410ms var(--ease-out) var(--edit-at) backwards;
+  }
+  .perform :is(h1, p):not(.touched) .space::before {
+    animation: bracket 300ms var(--ease-out) calc(var(--edit-at) + 90ms) backwards;
+  }
+  .perform :is(h1, p):not(.touched) .ink {
+    animation: draw 600ms cubic-bezier(.44,0,.16,1) var(--ink-at) backwards;
+  }
+  .rest, .space::before { transition: transform 350ms var(--ease-out); }
+  .ink { transition: stroke-dashoffset 420ms var(--ease-in-out); }
+  .draft .ink { transition-duration: 220ms; }
+  .switch { transition: background-color var(--dur-short); }
+  .edit:active .switch::before { scale: .85; }
+
+  /* Underlines and arrow movement stay inside fixed pointer targets. */
+  #menu a, .links a { position: relative; }
+  #menu a::after, .links a::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 5px;
+    height: 2px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 280ms var(--ease-out);
+  }
+  :is(#menu, .links) a:is(:hover, :focus-visible)::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+  .primary .icon, .links .icon, .pager .icon, .agents img, .brand img, .menu-toggle path {
+    transition: transform 300ms var(--ease-out);
+    transform-origin: center;
+  }
+  .primary:is(:hover, :focus-visible) .icon { transform: translateY(3px); }
+  .links a:is(:hover, :focus-visible) .icon { transform: translateY(-3px); }
+  .prev:hover .icon { transform: translateX(-3px); }
+  .next:hover .icon { transform: translateX(3px); }
+  :is(.agents a, .brand):is(:hover, :focus-visible) img { transform: rotate(-8deg) scale(1.09); }
+  .feedback:not(:empty) { animation: confirm 180ms var(--ease-out); }
+  .copied .icon { animation: draw 320ms var(--ease-out); stroke-dasharray: 1; }
+  .copied { color: var(--color-deep); }
+  .sample del, .sample ins, .sheet ins {
+    text-decoration: none;
+    background: linear-gradient(currentColor 0 0) no-repeat left var(--stroke-y, 90%) / 100% .045em;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .sample del { --stroke-y: 49%; }
+  @keyframes proof {
+    from { background-size: 0% .045em; }
+  }
+  .reading :is(del, ins) { animation: proof 420ms var(--ease-out) backwards; }
+  .reading [hidden] ins { animation: none; }
+  .reading ins { animation-delay: 140ms; }
+  .perform + .agents::before, .perform + .imprint::before {
+    transform-origin: left;
+    animation: sweep 760ms var(--ease-out) 240ms backwards;
+  }
+
+  @media (min-width: 47.01rem) {
+    .folders button::after {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto;
+      height: 16px;
+      background: inherit;
+      border-radius: inherit;
+      transition: transform var(--dur-short) var(--ease-out);
+    }
+    .folders button:hover::after { transform: translateY(-4px); }
+    .folders button[aria-pressed="true"]::after { transform: translateY(-8px); }
+  }
+  @media (max-width: 47rem) {
+    .menu-toggle[aria-expanded="true"] path:first-child { transform: translateY(4px) rotate(45deg); }
+    .menu-toggle[aria-expanded="true"] path:last-child { transform: translateY(-4px) rotate(-45deg); }
+    #menu.visible { animation: reveal 250ms var(--ease-out); }
+  }
+}
+
+/* The selection remains visible with scripting disabled or motion reduced. */
+.indicator {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  transform-origin: top left;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1.5px var(--color-accent);
+}
+.choices .indicator {
+  inset: auto 0 -2px;
+  height: 2px;
+  background: var(--color-accent);
+  box-shadow: none;
+}
+:is(.platforms, .choices) button { position: relative; }
+.platforms button:has(.indicator) { box-shadow: none; }
+.choices button:has(.indicator) { border-color: transparent; }

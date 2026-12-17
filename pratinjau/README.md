@@ -6,6 +6,12 @@ skill untuk membaca permintaan, contoh hasil, dan alasan penyuntingannya.
 Semua contoh adalah ilustrasi yang sudah disiapkan, bukan respons langsung
 model atau hasil pengujian.
 
+Sentuh cangkir di awal halaman untuk membuat riak. Cangkir di bagian
+penutup memutar ulang animasi kopi habis. Keduanya juga bisa dipilih
+dengan Tab lalu diaktifkan dengan Enter atau spasi. Jika pengurangan
+gerak aktif di perangkat, kedua adegan tampil sebagai gambar diam.
+Sakelar **Suntingan** dan semua contoh tetap bisa digunakan.
+
 ## Menjalankan di komputer sendiri
 
 Dari akar repositori:

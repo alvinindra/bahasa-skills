@@ -4,6 +4,17 @@ All notable changes to bahasa-skills are documented here. This project follows [
 
 ## [Unreleased]
 
+## [1.5.2] - 2026-12-17
+
+### Changed
+
+- [Situs bahasa-skills](https://alvinindra.github.io/bahasa-skills/) memperagakan cara memisahkan “Kapan pun” saat halaman dibuka. Coba sakelar **Suntingan** atau sentuh kopi untuk membuat riak. Saat penutup terlihat, kopi menyusut dan tinta melingkari kata “beres”.
+- Penanda pilihan mengikuti perpindahan contoh dan agen. Tanda centang muncul setelah teks berhasil disalin. Situs mengikuti pengaturan pengurangan gerak di perangkat.
+
+### Fixed
+
+- Posisi tombol sebelumnya dan berikutnya tetap saat pengunjung berganti contoh skill di ponsel. Isi kelima skill dan pemeriksa bahasa tetap sama.
+
 ## [1.5.1] - 2026-12-17
 
 ### Added
