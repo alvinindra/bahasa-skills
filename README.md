@@ -4,7 +4,7 @@
 
 # bahasa-skills
 
-Paket untuk menulis, menyunting, meringkas, menerjemahkan, dan memeriksa naskah bahasa Indonesia di Claude Code, Antigravity, Codex, dan OpenCode. Satu skill inti mengatur bahasa dan keutuhan makna. Empat skill lain menangani pemasaran, situs dan aplikasi, SEO, serta penelitian.
+Paket skill untuk Claude Code, Antigravity, Codex, dan OpenCode untuk menulis bahasa Indonesia yang bermutu: diksi tepat, kaidah benar, ragam sesuai situasi, dan **bebas AI slop** (frasa klise, struktur generik, serta kosakata khas keluaran mesin).
 
 Repo: https://github.com/alvinindra/bahasa-skills
 
