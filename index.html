@@ -9,8 +9,10 @@
   <link rel="icon" href="images/ikon.png">
   <link rel="preload" as="font" href="fonts/newsreader.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="fonts/rethink.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script src="main.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=1.5.2">
+  <link rel="stylesheet" href="motion.css?v=1.5.2">
+  <script src="main.js?v=1.5.2" defer></script>
+  <script src="coffee.js?v=1.5.2" defer></script>
 </head>
 <body id="atas">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -23,7 +25,7 @@
   <header class="container">
     <a class="brand" href="#atas"><img src="images/ikon.png" width="32" height="32" alt="">bahasa-skills</a>
     <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
-      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg>
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8h20"/><path d="M2 16h20"/></svg>
     </button>
     <nav aria-label="Utama" id="menu">
       <a href="#paket">Isi paket</a>
@@ -35,8 +37,18 @@
   <main id="utama">
     <section aria-labelledby="judul" class="hero">
       <div class="container intro">
-        <h1 id="judul">Kapan<span class="space"> </span>pun kamu<br>sempat, kita ngopi.</h1>
-        <img class="cup" width="1320" height="1320" src="images/ngopi.webp" alt="" fetchpriority="high">
+        <h1 id="judul">
+          <span class="line">Kapan<span class="space"> </span><span class="rest">pun kamu</span></span>
+          <span class="line">sempat, kita <span class="marked">ngopi.<svg class="ink" aria-hidden="true" viewBox="0 0 260 30" preserveAspectRatio="none"><path pathLength="1" d="M3 25Q118 -3 253 11Q260 12 251 14L190 23"/></svg></span></span>
+        </h1>
+        <div class="cup">
+          <div class="saucer">
+            <img width="1320" height="1320" src="images/ngopi.webp" alt="" fetchpriority="high">
+            <canvas class="coffee" width="180" height="180" aria-hidden="true"></canvas>
+            <canvas class="steam" width="144" height="192" aria-hidden="true"></canvas>
+          </div>
+          <button class="replay" type="button" aria-label="Buat riak di permukaan kopi"></button>
+        </div>
         <div class="annotation">
           <button class="edit" type="button" aria-pressed="true" aria-controls="judul">
             <span class="switch" aria-hidden="true"></span>Suntingan
@@ -45,7 +57,7 @@
         </div>
         <div class="pitch">
           <p>Lima skill untuk agen AI yang menulis dan menyunting dalam bahasa Indonesia.</p>
-          <a class="primary" href="#pasang">Pasang bahasa-skills</a>
+          <a class="primary" href="#pasang">Pasang bahasa-skills<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
         </div>
       </div>
       <div class="agents container">
@@ -75,7 +87,7 @@
             <h3>Bahasa Inti</h3>
             <p>“Betulkan ejaannya saja. Jangan ubah gaya chat ini: Aku tunggu dikedai kopi yang kemarin, ya.”</p>
             <button type="button" class="copy" data-source="prompt"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Salin prompt</span></button>
-            <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.1/skills/bahasa-inti/SKILL.md">Panduan Bahasa Inti</a>
+            <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.2/skills/bahasa-inti/SKILL.md">Panduan Bahasa Inti</a>
           </div>
           <figure>
             <blockquote>Aku tunggu <ins>di kedai</ins> kopi yang kemarin, ya.</blockquote>
@@ -87,7 +99,7 @@
             <h3>Pemasaran</h3>
             <p>“Tulis poster untuk kedai kopi. Sabtu ini, khusus pukul 08.00 sampai 10.00, kopi susu harganya Rp18.000 per gelas.”</p>
             <button type="button" class="copy" data-source="prompt"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Salin prompt</span></button>
-            <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.1/skills/bahasa-marketing/SKILL.md">Panduan pemasaran</a>
+            <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.2/skills/bahasa-marketing/SKILL.md">Panduan pemasaran</a>
           </div>
           <figure>
             <blockquote>Sabtu pagi, kopi susu <strong>Rp18.000</strong><small>per gelas, hanya pukul 08.00 sampai 10.00.</small></blockquote>
@@ -99,7 +111,7 @@
             <h3>Situs dan aplikasi</h3>
             <p>“Tulis pesan untuk pembeli kopi. Koneksi terputus setelah ia membayar. Statusnya belum diketahui. Ada halaman Riwayat Pesanan.”</p>
             <button type="button" class="copy" data-source="prompt"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Salin prompt</span></button>
-            <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.1/skills/bahasa-website/SKILL.md">Panduan situs dan aplikasi</a>
+            <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.2/skills/bahasa-website/SKILL.md">Panduan situs dan aplikasi</a>
           </div>
           <figure>
             <blockquote>Status pembayaran belum diketahui<small>Koneksi terputus. Cek Riwayat Pesanan sebelum membayar lagi.</small></blockquote>
@@ -111,7 +123,7 @@
             <h3>Artikel SEO</h3>
             <p>“Buat judul dan pembuka artikel tentang cara menyimpan biji kopi. Gunakan hanya dua kiat ini: wadah kedap udara dan tempat yang gelap.”</p>
             <button type="button" class="copy" data-source="prompt"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Salin prompt</span></button>
-            <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.1/skills/bahasa-seo/SKILL.md">Panduan artikel SEO</a>
+            <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.2/skills/bahasa-seo/SKILL.md">Panduan artikel SEO</a>
           </div>
           <figure>
             <blockquote>Cara Menyimpan Biji Kopi<small>Masukkan biji kopi ke dalam wadah kedap udara, lalu simpan di tempat gelap.</small></blockquote>
@@ -123,7 +135,7 @@
             <h3>Penelitian</h3>
             <p>“Ringkas survei fiktif ini. Dari 40 responden, 12 minum kopi setelah pukul 18.00. Survei tidak menanyakan kualitas tidur.”</p>
             <button type="button" class="copy" data-source="prompt"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Salin prompt</span></button>
-            <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.1/skills/bahasa-peneliti/SKILL.md">Panduan penelitian</a>
+            <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.2/skills/bahasa-peneliti/SKILL.md">Panduan penelitian</a>
           </div>
           <figure>
             <blockquote>12 dari 40<small>responden minum kopi setelah pukul 18.00. Survei ini tidak mengukur kualitas tidur.</small></blockquote>
@@ -168,8 +180,8 @@
         </article>
       </div>
       <div class="references">
-        <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.1/CONTOH-ASTRA.md">Baca 8 contoh GPT-6.3 Astra</a>
-        <a href="https://github.com/alvinindra/bahasa-skills/tree/v1.5.1#pemeriksa-otomatis">Cara memeriksa naskah secara lokal</a>
+        <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.2/CONTOH-ASTRA.md">Baca 8 contoh GPT-6.3 Astra</a>
+        <a href="https://github.com/alvinindra/bahasa-skills/tree/v1.5.2#pemeriksa-otomatis">Cara memeriksa naskah secara lokal</a>
       </div>
     </section>
 
@@ -177,7 +189,7 @@
       <div class="container">
         <div class="section-heading">
           <h2 id="pasang-title">Pasang bahasa-skills.</h2>
-          <a class="all-install" href="https://github.com/alvinindra/bahasa-skills/tree/v1.5.1#instalasi">Panduan pemasangan lengkap</a>
+          <a class="all-install" href="https://github.com/alvinindra/bahasa-skills/tree/v1.5.2#instalasi">Panduan pemasangan lengkap</a>
         </div>
         <div class="install-grid">
           <div class="switches platforms" role="group" aria-label="Pilih agen atau cara pemasangan">
@@ -254,19 +266,28 @@ git clone https://github.com/alvinindra/bahasa-skills.git .agents/skills/bahasa-
 
   <footer>
     <div class="container close">
-      <img width="828" height="828" src="images/habis.webp" alt="">
-      <p>Naskah beres.<br>Kopi<span class="space"> </span>pun habis.</p>
+      <div class="cup">
+        <div class="saucer">
+          <img width="828" height="828" src="images/habis.webp" alt="">
+          <canvas class="coffee" width="180" height="180" aria-hidden="true"></canvas>
+        </div>
+        <button class="replay" type="button" aria-label="Putar ulang animasi kopi habis"></button>
+      </div>
+      <p>
+        <span class="line">Naskah <span class="marked">beres.<svg class="ink" aria-hidden="true" viewBox="0 0 280 120" preserveAspectRatio="none"><path pathLength="1" d="M220 14C143 -1 0 -8 4 65C5 118 143 120 216 104C299 86 286 24 216 17Q174 9 130 14"/></svg></span></span>
+        <span class="line">Kopi<span class="space"> </span><span class="rest">pun habis.</span></span>
+      </p>
       <div class="links">
-        <a href="#atas">Kembali ke awal</a>
+        <a href="#atas">Kembali ke awal<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
         <a href="#paket">Pilih skill</a>
-        <a href="https://github.com/alvinindra/bahasa-skills/tree/v1.5.1/sumber">Rujukan bahasa</a>
+        <a href="https://github.com/alvinindra/bahasa-skills/tree/v1.5.2/sumber">Rujukan bahasa</a>
         <a href="https://github.com/alvinindra/bahasa-skills">GitHub</a>
       </div>
     </div>
     <div class="container imprint">
       <a class="brand" href="#atas"><img src="images/ikon.png" alt="" width="28" height="28">bahasa-skills</a>
-      <a href="https://github.com/alvinindra/bahasa-skills/releases/tag/v1.5.1">v1.5.1</a>
-      <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.1/LICENSE">Lisensi MIT</a>
+      <a href="https://github.com/alvinindra/bahasa-skills/releases/tag/v1.5.2">v1.5.2</a>
+      <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.2/LICENSE">Lisensi MIT</a>
     </div>
   </footer>
   <p class="feedback" role="status"></p>
