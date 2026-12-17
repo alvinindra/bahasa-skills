@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5ef">
+  <meta name="description" content="Lima skill untuk agen AI yang menulis dan menyunting dalam bahasa Indonesia. Coba contoh suntingannya, lalu pilih cara pasang untuk agenmu.">
+  <title>bahasa-skills | Bahasa Indonesia untuk agen AI</title>
+  <link rel="icon" href="images/ikon.png">
+  <link rel="preload" as="font" href="fonts/newsreader.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="fonts/rethink.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body id="atas">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12" height="12" rx="2"/><path d="M4.5 15.5a2 2 0 0 1-1-1.8V5.5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 1.2"/></symbol>
+    <symbol id="terminal" viewBox="0 0 24 24"><path d="m4 6 6 6-6 6m9 0h7"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="pen" viewBox="0 0 24 24"><path d="M4 16 17 3a2 2 0 0 1 3 0l1 1a2 2 0 0 1 0 3L8 20l-5 1zM14 6l4 4m-14 6 4 4"/></symbol>
+  </svg>
+  <a class="skip" href="#utama">Lewati navigasi</a>
+  <header class="container">
+    <a class="brand" href="#atas"><img src="images/ikon.png" width="32" height="32" alt="">bahasa-skills</a>
+    <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg>
+    </button>
+    <nav aria-label="Utama" id="menu">
+      <a href="#paket">Isi paket</a>
+      <a href="#contoh">Contoh suntingan</a>
+      <a href="#pasang">Cara pasang</a>
+    </nav>
+    <a class="github" href="https://github.com/alvinindra/bahasa-skills"><img src="images/github.svg" alt="" width="20" height="20">GitHub</a>
+  </header>
+  <main id="utama">
+    <section aria-labelledby="judul" class="hero">
+      <div class="container intro">
+        <h1 id="judul">Kapan<span class="space"> </span>pun kamu<br>sempat, kita ngopi.</h1>
+        <img class="cup" width="1320" height="1320" src="images/ngopi.webp" alt="" fetchpriority="high">
+        <div class="annotation">
+          <button class="edit" type="button" aria-pressed="true" aria-controls="judul">
+            <span class="switch" aria-hidden="true"></span>Suntingan
+          </button>
+          <p role="status">Spasi ditambahkan. Kata “ngopi” tetap.</p>
+        </div>
+        <div class="pitch">
+          <p>Lima skill untuk agen AI yang menulis dan menyunting dalam bahasa Indonesia.</p>
+          <a class="primary" href="#pasang">Pasang bahasa-skills</a>
+        </div>
+      </div>
+      <div class="agents container">
+        <p>Pilih agenmu</p>
+        <a href="#pasang" data-agent="codex"><img src="images/codex.svg" alt="" width="32" height="32">Codex</a>
+        <a href="#pasang" data-agent="antigravity"><img src="images/antigravity.svg" alt="" width="32" height="32">Antigravity</a>
+        <a href="#pasang" data-agent="claude"><img src="images/claudecode.svg" alt="" width="32" height="32">Claude Code</a>
+        <a href="#pasang" data-agent="opencode"><img src="images/opencode.svg" alt="" width="32" height="32">OpenCode</a>
+      </div>
+    </section>
+
+    <section class="collection container" id="paket" aria-labelledby="paket-title">
+      <div class="section-heading">
+        <h2 id="paket-title">Satu kopi, lima cara menulis.</h2>
+        <p>Bahasa Inti menjaga makna tulisanmu. Empat skill lain membantu agen menyesuaikan tulisan dengan pembacanya.</p>
+      </div>
+      <div class="switches folders" role="group" aria-label="Pilih skill untuk melihat contoh">
+        <button type="button" aria-controls="inti" aria-pressed="true">Bahasa Inti</button>
+        <button type="button" aria-controls="iklan" aria-pressed="false">Pemasaran</button>
+        <button type="button" aria-controls="situs" aria-pressed="false">Situs dan aplikasi</button>
+        <button type="button" aria-controls="seo" aria-pressed="false">Artikel SEO</button>
+        <button type="button" aria-controls="riset" aria-pressed="false">Penelitian</button>
+      </div>
+      <div class="folio">
+        <article class="sheet" id="inti">
+          <div class="brief">
+            <h3>Bahasa Inti</h3>
+            <p>“Betulkan ejaannya saja. Jangan ubah gaya chat ini: Aku tunggu dikedai kopi yang kemarin, ya.”</p>
+            <button type="button" class="copy" data-source="prompt"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Salin prompt</span></button>
+            <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.1/skills/bahasa-inti/SKILL.md">Panduan Bahasa Inti</a>
+          </div>
+          <figure>
+            <blockquote>Aku tunggu <ins>di kedai</ins> kopi yang kemarin, ya.</blockquote>
+            <figcaption>Kata depan “di” ditulis terpisah. Kata “aku” dan nada akrabnya tetap.</figcaption>
+          </figure>
+        </article>
+        <article class="sheet" id="iklan">
+          <div class="brief">
+            <h3>Pemasaran</h3>
+            <p>“Tulis poster untuk kedai kopi. Sabtu ini, khusus pukul 08.00 sampai 10.00, kopi susu harganya Rp18.000 per gelas.”</p>
+            <button type="button" class="copy" data-source="prompt"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Salin prompt</span></button>
+            <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.1/skills/bahasa-marketing/SKILL.md">Panduan pemasaran</a>
+          </div>
+          <figure>
+            <blockquote>Sabtu pagi, kopi susu <strong>Rp18.000</strong><small>per gelas, hanya pukul 08.00 sampai 10.00.</small></blockquote>
+            <figcaption>Harga dan jam berlaku jelas. Tak ada klaim diskon atau stok terbatas.</figcaption>
+          </figure>
+        </article>
+        <article class="sheet" id="situs">
+          <div class="brief">
+            <h3>Situs dan aplikasi</h3>
+            <p>“Tulis pesan untuk pembeli kopi. Koneksi terputus setelah ia membayar. Statusnya belum diketahui. Ada halaman Riwayat Pesanan.”</p>
+            <button type="button" class="copy" data-source="prompt"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Salin prompt</span></button>
+            <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.1/skills/bahasa-website/SKILL.md">Panduan situs dan aplikasi</a>
+          </div>
+          <figure>
+            <blockquote>Status pembayaran belum diketahui<small>Koneksi terputus. Cek Riwayat Pesanan sebelum membayar lagi.</small></blockquote>
+            <figcaption>Koneksi yang terputus belum tentu berarti pembayaran gagal.</figcaption>
+          </figure>
+        </article>
+        <article class="sheet" id="seo">
+          <div class="brief">
+            <h3>Artikel SEO</h3>
+            <p>“Buat judul dan pembuka artikel tentang cara menyimpan biji kopi. Gunakan hanya dua kiat ini: wadah kedap udara dan tempat yang gelap.”</p>
+            <button type="button" class="copy" data-source="prompt"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Salin prompt</span></button>
+            <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.1/skills/bahasa-seo/SKILL.md">Panduan artikel SEO</a>
+          </div>
+          <figure>
+            <blockquote>Cara Menyimpan Biji Kopi<small>Masukkan biji kopi ke dalam wadah kedap udara, lalu simpan di tempat gelap.</small></blockquote>
+            <figcaption>Pembaca langsung mendapat jawaban, tanpa janji berapa lama kopi akan awet.</figcaption>
+          </figure>
+        </article>
+        <article class="sheet" id="riset">
+          <div class="brief">
+            <h3>Penelitian</h3>
+            <p>“Ringkas survei fiktif ini. Dari 40 responden, 12 minum kopi setelah pukul 18.00. Survei tidak menanyakan kualitas tidur.”</p>
+            <button type="button" class="copy" data-source="prompt"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Salin prompt</span></button>
+            <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.1/skills/bahasa-peneliti/SKILL.md">Panduan penelitian</a>
+          </div>
+          <figure>
+            <blockquote>12 dari 40<small>responden minum kopi setelah pukul 18.00. Survei ini tidak mengukur kualitas tidur.</small></blockquote>
+            <figcaption>Data contoh ini tidak cukup untuk menyimpulkan pengaruh kopi terhadap tidur.</figcaption>
+          </figure>
+        </article>
+      </div>
+      <div class="folio-foot">
+        <p>Contoh rekaan untuk tiap skill.</p>
+        <div class="pager">
+          <button type="button" class="prev" aria-label="Skill sebelumnya"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+          <span class="number" aria-live="polite">1 / 5</span>
+          <button type="button" class="next" aria-label="Skill berikutnya"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="examples container" id="contoh" aria-labelledby="contoh-title">
+      <div class="section-heading">
+        <h2 id="contoh-title">Apa yang berubah?</h2>
+        <div class="switches choices" role="group" aria-label="Pilih contoh suntingan">
+          <button type="button" aria-pressed="true" aria-controls="ejaan">Ejaan</button>
+          <button type="button" aria-pressed="false" aria-controls="sapaan">Sapaan</button>
+          <button type="button" aria-pressed="false" aria-controls="ringkas">Keringkasan</button>
+        </div>
+      </div>
+      <div aria-live="polite" aria-atomic="true">
+        <article id="ejaan" class="sample">
+          <div><h3>Sebelum</h3><p><del>Kapanpun</del> kamu siap, kabari aku <del>disini</del>, ya.</p></div>
+          <div><h3>Sesudah</h3><p><ins>Kapan pun</ins> kamu siap, kabari aku <ins>di sini</ins>, ya.</p></div>
+          <p class="note">Dalam kalimat ini, partikel “pun” dan kata depan “di” ditulis terpisah.</p>
+        </article>
+        <article id="sapaan" class="sample">
+          <div><h3>Sebelum</h3><p>Anda bisa mengunduh bukti <del>pembayaranmu</del> di sini.</p></div>
+          <div><h3>Sesudah</h3><p>Anda bisa mengunduh bukti <ins>pembayaran Anda</ins> di sini.</p></div>
+          <p class="note">Sapaan “Anda” dipakai sejak awal. Akhiran “-mu” akan mengubah nada di tengah kalimat.</p>
+        </article>
+        <article id="ringkas" class="sample">
+          <div><h3>Sebelum</h3><p>Kami akan <del>melakukan pengecekan</del> berkas besok pagi.</p></div>
+          <div><h3>Sesudah</h3><p>Kami akan <ins>memeriksa</ins> berkas besok pagi.</p></div>
+          <p class="note">Satu kata kerja sudah cukup. Siapa yang memeriksa dan kapan waktunya tetap jelas.</p>
+        </article>
+      </div>
+      <div class="references">
+        <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.1/CONTOH-ASTRA.md">Baca 8 contoh GPT-6.3 Astra</a>
+        <a href="https://github.com/alvinindra/bahasa-skills/tree/v1.5.1#pemeriksa-otomatis">Cara memeriksa naskah secara lokal</a>
+      </div>
+    </section>
+
+    <section id="pasang" class="install" aria-labelledby="pasang-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="pasang-title">Pasang bahasa-skills.</h2>
+          <a class="all-install" href="https://github.com/alvinindra/bahasa-skills/tree/v1.5.1#instalasi">Panduan pemasangan lengkap</a>
+        </div>
+        <div class="install-grid">
+          <div class="switches platforms" role="group" aria-label="Pilih agen atau cara pemasangan">
+            <button type="button" aria-controls="codex" aria-pressed="true"><img src="images/codex.svg" width="26" height="26" alt="">Codex</button>
+            <button type="button" aria-controls="antigravity" aria-pressed="false"><img src="images/antigravity.svg" width="26" height="26" alt="">Antigravity</button>
+            <button type="button" aria-controls="claude" aria-pressed="false"><img src="images/claudecode.svg" width="26" height="26" alt="">Claude Code</button>
+            <button type="button" aria-controls="opencode" aria-pressed="false"><img src="images/opencode.svg" width="26" height="26" alt="">OpenCode</button>
+            <button type="button" aria-controls="cli" aria-pressed="false"><svg aria-hidden="true" class="icon"><use href="#terminal"/></svg>Skills CLI</button>
+            <button type="button" aria-controls="clone" aria-pressed="false"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M6 7.5v9m12-9c0 9-12 2-12 9"/></svg>Klon Git</button>
+          </div>
+          <div class="instructions" aria-live="polite">
+            <article id="codex">
+              <h3>Codex untuk semua proyek</h3>
+              <p>Jalankan kedua baris ini di Bash atau Git Bash. Jika kamu sudah memasang paket secara global untuk OpenCode, lewati langkah ini.</p>
+              <div class="command">
+                <code>mkdir -p "$HOME/.agents/skills"
+git clone https://github.com/alvinindra/bahasa-skills.git "$HOME/.agents/skills/bahasa-skills"</code>
+                <button type="button" class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Salin</span></button>
+              </div>
+            </article>
+            <article id="antigravity">
+              <h3>Antigravity untuk semua proyek</h3>
+              <p>Jalankan kedua baris ini di Bash atau Git Bash. Untuk satu proyek saja, pilih Klon Git.</p>
+              <div class="command">
+                <code>mkdir -p "$HOME/.gemini/config/skills"
+git clone https://github.com/alvinindra/bahasa-skills.git "$HOME/.gemini/config/skills/bahasa-skills"</code>
+                <button type="button" class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Salin</span></button>
+              </div>
+            </article>
+            <article id="claude">
+              <h3>Plugin Claude Code</h3>
+              <p>Tambahkan katalog lewat terminal.</p>
+              <div class="command">
+                <code>claude plugin marketplace add alvinindra/bahasa-skills</code>
+                <button type="button" class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Salin</span></button>
+              </div>
+              <p>Lalu jalankan perintah ini dalam sesi Claude Code.</p>
+              <div class="command">
+                <code>/plugin install bahasa-skills@bahasa-skills</code>
+                <button type="button" class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Salin</span></button>
+              </div>
+            </article>
+            <article id="opencode">
+              <h3>OpenCode untuk semua proyek</h3>
+              <p>OpenCode dan Codex bisa memakai folder yang sama. Jika paket belum ada, jalankan kedua baris ini di Bash atau Git Bash.</p>
+              <div class="command">
+                <code>mkdir -p "$HOME/.agents/skills"
+git clone https://github.com/alvinindra/bahasa-skills.git "$HOME/.agents/skills/bahasa-skills"</code>
+                <button type="button" class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Salin</span></button>
+              </div>
+            </article>
+            <article id="cli">
+              <h3>Pasang lewat Skills CLI</h3>
+              <p>Jalankan di terminal. Pilih paket bahasa-skills bila tersedia. Jika memasang per kategori, sertakan Bahasa Inti.</p>
+              <div class="command">
+                <code>npx skills add alvinindra/bahasa-skills</code>
+                <button type="button" class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Salin</span></button>
+              </div>
+            </article>
+            <article id="clone">
+              <h3>Klon Git untuk satu proyek</h3>
+              <p>Jalankan dari folder proyek di Bash atau Git Bash untuk Codex, OpenCode, atau Antigravity. Pastikan paket belum terpasang di folder tujuan.</p>
+              <div class="command">
+                <code>mkdir -p .agents/skills
+git clone https://github.com/alvinindra/bahasa-skills.git .agents/skills/bahasa-skills</code>
+                <button type="button" class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span>Salin</span></button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container close">
+      <img width="828" height="828" src="images/habis.webp" alt="">
+      <p>Naskah beres.<br>Kopi<span class="space"> </span>pun habis.</p>
+      <div class="links">
+        <a href="#atas">Kembali ke awal</a>
+        <a href="#paket">Pilih skill</a>
+        <a href="https://github.com/alvinindra/bahasa-skills/tree/v1.5.1/sumber">Rujukan bahasa</a>
+        <a href="https://github.com/alvinindra/bahasa-skills">GitHub</a>
+      </div>
+    </div>
+    <div class="container imprint">
+      <a class="brand" href="#atas"><img src="images/ikon.png" alt="" width="28" height="28">bahasa-skills</a>
+      <a href="https://github.com/alvinindra/bahasa-skills/releases/tag/v1.5.1">v1.5.1</a>
+      <a href="https://github.com/alvinindra/bahasa-skills/blob/v1.5.1/LICENSE">Lisensi MIT</a>
+    </div>
+  </footer>
+  <p class="feedback" role="status"></p>
+</body>
+</html>
