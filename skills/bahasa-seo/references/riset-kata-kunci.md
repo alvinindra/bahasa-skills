@@ -2,11 +2,11 @@
 
 ## Cara orang Indonesia mencari
 
-- **Bentuk informal sering menang volume.** "hp" > "ponsel"; "cara bikin" hidup berdampingan dengan "cara membuat"; "laptop murah buat kerja" bukan "laptop terjangkau untuk bekerja". Kata kunci mengikuti jari pengguna, bukan KBBI; prosa artikelnya yang mengikuti KBBI.
-- **Penanda transaksional khas:** harga, beli, murah, promo, diskon, terdekat, jasa, paket, dijual, sewa, cicilan. Kueri berpenanda ini milik halaman layanan/produk.
+- **Bandingkan bentuk informal dan formal.** "hp" dan "ponsel", "cara bikin" dan "cara membuat" bisa mewakili kebutuhan serupa. Popularitasnya perlu data sesuai lokasi dan periode.
+- **Petunjuk transaksi:** harga, beli, murah, promo, diskon, terdekat, jasa, paket, dijual, sewa, cicilan. Baca seluruh kueri: "cara menghitung cicilan" berbeda dari "ajukan cicilan".
 - **Penanda komersial:** terbaik, rekomendasi, review, vs, kelebihan kekurangan, worth it.
-- **Kueri percakapan & voice search** berbentuk kalimat penuh: "bagaimana cara mengurus…", "apa bedanya … dan …", "kenapa … tidak bisa …". Jadikan heading H2 persis berbentuk pertanyaannya.
-- **Long-tail** (±3–5 kata) = volume kecil, niat jelas, persaingan rendah. Ini fondasi situs baru. "website company profile" kalah realistis dibanding "harga website company profile Jakarta" untuk situs muda.
+- **Kueri percakapan**: "apa bedanya … dan …", "kenapa … tidak bisa …". Pakai sebagai subjudul jika membantu, tanpa harus menyalin persis.
+- **Kueri spesifik**: "harga situs profil perusahaan di Jakarta" memberi konteks lebih sempit daripada "harga situs". Banyaknya kata tidak membuktikan volume kecil, persaingan rendah, atau peluang peringkat.
 
 ## Menemukan diksi audiens (tanpa tool berbayar)
 
@@ -16,7 +16,7 @@ Tiga sumber diksi paling jujur:
 2. **Ulasan produk kompetitor** (marketplace, Google Maps): kosakata keluhan dan pujian yang sebenarnya.
 3. **Kolom komentar** akun media sosial di industri yang sama.
 
-Verifikasi bentuk dominan lewat **Google Autocomplete** (ketik kata kunci + huruf a, b, c…), **People Also Ask**, dan bagian "Pencarian terkait". Catat bentuk persisnya: singkatan, urutan kata, campuran Inggris ("hp gaming", "outfit kondangan").
+Jika tersedia, catat saran pelengkapan otomatis, pertanyaan terkait, atau pencarian terkait. Gunakan sebagai petunjuk diksi, bukan bukti volume atau peringkat. Jangan mengaku melihat hasil yang belum diperiksa. Samarkan identitas dalam bahan pelanggan.
 
 Dengan tool (Keyword Planner, Ahrefs, Semrush, Ubersuggest): saring lokasi Indonesia + bahasa Indonesia; volume global menyesatkan.
 
@@ -31,17 +31,17 @@ Dengan tool (Keyword Planner, Ahrefs, Semrush, Ubersuggest): saring lokasi Indon
 
 Sebelum masuk daftar produksi, satu kueri harus lolos tiga pertanyaan:
 
-1. **Ada yang mencari?** (autocomplete/PAA memunculkannya; atau data tool.)
-2. **Bisa menang?** Lihat 10 teratas: kalau semuanya situs raksasa + hasilnya sudah sangat bagus, cari long-tail yang lebih spesifik.
-3. **Ada nilai tambah?** Sebut eksplisit apa yang akan dimiliki artikel ini dan tidak dimiliki pesaing: data internal, studi kasus klien, harga nyata pasar lokal, pengalaman langsung, pembaruan tahun ini. **Tidak ada jawaban = tidak ditulis.** Ini aturan Google sekaligus aturan anti-slop: meringkas 10 artikel jadi artikel ke-11 adalah definisi slop SEO.
+1. **Apa dasar kebutuhan pembaca?** Pertanyaan pelanggan, data kueri, atau hipotesis penulis?
+2. **Apa yang sudah terjawab?** Bila bisa memeriksa hasil pencarian, catat jenis halaman dan celah yang tampak. Bila tidak, jangan mengarang analisis pesaing.
+3. **Apa nilai tambah halaman ini?** Misalnya panduan keputusan, data internal yang boleh dipublikasikan, atau perhitungan yang bisa diikuti. Jika bahan belum cukup, usulkan sudut yang lebih sempit atau data yang perlu diminta.
 
 ## Format keluaran riset
 
 Saat diminta riset kata kunci / rencana konten, hasilkan tabel:
 
-| Kata kunci | Intent | Format halaman | Sudut nilai tambah | Prioritas |
+| Usulan kueri | Maksud sementara | Format halaman | Bahan yang perlu disiapkan | Dasar prioritas |
 |---|---|---|---|---|
-| harga website company profile | Transaksional | Halaman layanan | Rincian harga nyata + kalkulator | Tinggi |
-| cara memilih agensi web | Komersial | Artikel panduan | Checklist dari 50+ proyek internal | Sedang |
+| harga website company profile | Membandingkan paket | Halaman layanan | Harga dan cakupan tiap paket | Dahulukan bila harga tersedia dan tujuan utamanya penjualan |
+| cara memilih agensi web | Menilai alternatif | Artikel panduan | Contoh pertanyaan untuk calon agensi | Dahulukan bila calon klien membutuhkan panduan seleksi |
 
-Tandai angka volume sebagai perkiraan bila tidak ada akses data, dan katakan tool apa yang dipakai untuk memverifikasi.
+Tanpa data, hilangkan kolom volume atau tulis "belum ada data", bukan nol maupun angka perkiraan rekaan. Bila ada angka, cantumkan sumber, lokasi, rentang waktu, dan satuan. Bedakan angka pengamatan dari perkiraan alat.

@@ -1,10 +1,10 @@
 # Sumber: Ciri Tulisan AI (AI Slop)
 
-Dipakai untuk: Sepuluh Larangan Keras (bahasa-inti), seluruh isi frasa-terlarang.md, penyuntingan.md, dan daftar pola di `scripts/periksa.py`.
+Dipakai untuk: sepuluh kelompok pola L1–L10 (bahasa-inti), frasa-terlarang.md, penyuntingan.md, dan daftar pola di `scripts/periksa.py`.
 
 Riset pertama: Agustus 2026. Riset kedua: 21 November 2026 (ditandai **[Nov 2026]**).
 
-Temuan metodologis: sampai November 2026 **belum ada studi korpus kosakata berlebih untuk bahasa Indonesia**. Daftar frasa Indonesia di paket ini disusun dari tiga lapis: (1) butir yang disebut sumber berbahasa Indonesia, (2) kalque dari daftar berbahasa Inggris yang terdokumentasi, (3) pola keluaran LLM berbahasa Indonesia yang dikenali penyusun. Lapis 2 dan 3 bersifat kualitatif.
+Riset paket sampai November 2026 belum menemukan studi korpus kosakata berlebih yang menguji daftar frasa Indonesia ini. Daftar disusun dari tiga lapis: (1) butir yang disebut sumber berbahasa Indonesia, (2) adaptasi daftar berbahasa Inggris, (3) pola keluaran model berbahasa Indonesia yang dikenali penyusun. Daftar ini bersifat kualitatif.
 
 ## Deteksi tulisan AI versi media dan penyunting Indonesia
 
@@ -61,16 +61,18 @@ Temuan metodologis: sampai November 2026 **belum ada studi korpus kosakata berle
 
 ## Penulisan skill
 
+- [Panduan Agent Skills](https://agentskills.io/skill-creation/best-practices) dan [panduan Claude Code](https://code.claude.com/docs/en/skills) [P] · 17 Desember 2026: deskripsi memuat maksud pengguna, instruksi inti ringkas, sumber pendukung dibaca sesuai tugas.
+
 - https://agentskills.io/specification [P] **[Nov 2026]** · batas `name` dan `description` (1.024 karakter), SKILL.md di bawah 500 baris, folder `scripts/` dan `references/`, pemuatan bertahap.
 - https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices [P] **[Nov 2026]** · ringkas, uji di semua model yang dipakai.
 - https://github.com/vercel-labs/skills [P] **[Nov 2026]** · Skills CLI (`npx skills add`) dan aturan penemuan skill dalam repo.
 
 ## Catatan keandalan
 
-1. **"Hiruk pikuk"**: dasar tertulisnya satu unggahan Threads. Larangannya dipertahankan karena murah dipatuhi, tetapi jangan diklaim sebagai temuan riset.
+1. **"Hiruk pikuk"**: dasar tertulisnya satu unggahan Threads. Perlakukan sebagai pemicu tinjauan, bukan bukti atau larangan untuk makna harfiah.
 2. **Tanda pisah**: Wikipedia memindahkannya ke indikator historis per September 2026. Paket ini tetap melarangnya sebagai tanda baca gaya karena penulis Indonesia jarang memakainya, padahal EYD V mengizinkannya untuk mengapit keterangan. Ini keputusan gaya paket, lebih ketat daripada kaidah.
 3. **Kapital judul**: versi sebelum November 2026 menyebut gaya kalimat sebagai satu-satunya yang benar dan menghitung Title Case sebagai pelanggaran. Itu meniru Manual of Style Wikipedia bahasa Inggris dan bertentangan dengan EYD V butir F.21. Sudah dikoreksi: yang salah adalah kata tugas berkapital dan gaya yang bercampur.
-4. **Belum ada studi korpus kosakata berlebih untuk bahasa Indonesia** (Garuda, SINTA, korpus berita). Daftar frasa Indonesia bersifat kualitatif; revisi saat studi semacam itu terbit.
+4. Hasil korpus berbahasa Inggris tidak mengukur frekuensi padanan Indonesia. Revisi daftar bila tersedia penelitian Indonesia yang relevan.
 5. Kosakata khas bergeser tiap generasi model. Daftar kata diperlakukan sebagai potret, dan pola struktur (bagian 5 dan 9 frasa-terlarang.md) lebih awet daripada daftar kata.
 6. Jangan menjadikan "tulisan terlalu rapi/tanpa typo" sebagai penanda AI: menghukum penulis manusia yang teliti.
 7. Pola per model dari aidetectors.cc berasal dari satu sumber komersial tanpa data terbuka; dipakai sebagai contoh frasa, tidak sebagai klaim tentang model tertentu.

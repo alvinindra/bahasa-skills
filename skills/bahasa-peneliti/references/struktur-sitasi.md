@@ -2,10 +2,10 @@
 
 ## Anatomi artikel jurnal (IMRaD Indonesia)
 
-| Bagian | Isi wajib | Kesalahan tersering |
+| Bagian | Isi yang lazim | Kesalahan yang perlu dicegah |
 |---|---|---|
 | Judul | Variabel/fokus + konteks; ±12–15 kata; tanpa singkatan tak umum | Judul setengah kalimat promosi |
-| Abstrak | 150–250 kata; lima unsur berurutan (lihat templat) | Tanpa angka hasil; berisi sitasi |
+| Abstrak | Tujuan, metode, temuan, dan makna temuan sesuai gaya jurnal | Mengarang hasil, melebihkan kesimpulan, mengabaikan batas kata |
 | Kata kunci | 3–5; spesifik topik; alfabetis bila diminta | Kata generik ("analisis", "penelitian") |
 | Pendahuluan | Fenomena berdata → riset terdahulu → kesenjangan → tujuan | Pembuka globalisasi; tinjauan pustaka jadi daftar tanpa sintesis |
 | Metode | Desain; populasi-sampel + teknik; instrumen + validitas; prosedur; analisis | Terlalu ringkas untuk direplikasi |
@@ -16,30 +16,29 @@
 
 Skripsi/tesis memakai bab (Pendahuluan berisi latar belakang, rumusan, tujuan, manfaat; Tinjauan Pustaka terpisah). Struktur mengikuti pedoman kampus; kaidah bahasa tetap sama.
 
-**Tinjauan pustaka = sintesis, bukan daftar.** ❌ "Menurut A (2020)…. Menurut B (2021)…. Menurut C (2022)…." ✅ Kelompokkan per temuan/aliran: "Studi pada UMKM perkotaan konsisten menemukan X (A, 2020; B, 2021), tetapi dua studi di wilayah timur menunjukkan pola sebaliknya (C, 2022)."
+**Tinjauan pustaka = sintesis, bukan daftar.** Kelompokkan sumber menurut pertanyaan, metode, sampel, dan temuan. Bandingkan hasil yang benar-benar sebanding. Contoh pola dengan penanda, bukan sitasi nyata: "Dua studi pada UMKM perkotaan menemukan X (A, 2020; B, 2021). Studi di wilayah timur menemukan Y (C, 2022)." Jangan menyimpulkan perbedaan wilayah sebagai penyebab tanpa dukungan.
 
-## Templat abstrak (150–250 kata)
+## Templat abstrak
 
-> [Latar, 1–2 kalimat: fenomena + kesenjangan]. Penelitian ini bertujuan [tujuan]. [Metode: desain, sampel + jumlah, instrumen, analisis]. Hasil menunjukkan [temuan utama dengan angka; 2–3 kalimat]. [Simpulan + implikasi, 1–2 kalimat].
+> [Masalah spesifik]. Penelitian ini bertujuan [tujuan]. [Metode: desain, sumber data, prosedur, analisis]. [Temuan utama beserta ukuran atau tema sesuai pendekatan]. [Simpulan dan batas penerapan].
 
-Uji abstrak: pembaca yang hanya membaca abstrak tahu persis apa yang diteliti, bagaimana, apa hasilnya (berapa), dan kenapa penting.
+Tanpa pedoman tujuan, 150–250 kata bisa menjadi patokan awal. Uji apakah pembaca tahu apa yang diteliti, bagaimana, apa hasilnya, dan mengapa penting. Untuk proposal, ganti hasil dan simpulan dengan rencana analisis atau kontribusi yang dituju. Jika penelitian sudah selesai tetapi hasil tidak tersedia, minta hasilnya, bukan menebak.
 
 ## Protokol sitasi anti-halusinasi
 
-Referensi fiktif buatan AI punya semua ciri visual referensi asli (nama penulis nyata, jurnal nyata, DOI terformat rapi), tetapi dokumennya tidak ada. Kasus di kampus Indonesia: nama penulis dan jurnal valid, isi kutipan tidak pernah ditulis penulis itu. Karena itu:
+Nama penulis, jurnal, dan DOI yang tampak meyakinkan belum membuktikan bahwa publikasinya ada atau isinya mendukung klaim. Periksa keduanya:
 
-1. **Sumber sitasi hanya dua:** diberikan pengguna, atau dibuka-dan-diverifikasi langsung (judul-penulis-tahun-DOI dicek di halaman sumber/basis data). Ingatan model bukan sumber.
-2. Klaim yang butuh rujukan tapi belum ada sumber → tulis `[RUJUKAN DIPERLUKAN: <klaim>; cari di <arah pencarian>]`. Naskah dengan penanda jujur lebih berharga daripada naskah dengan rujukan palsu.
-3. Verifikasi per item sebelum masuk daftar pustaka: penulis, tahun, judul, jurnal/penerbit, volume-halaman, DOI aktif. DOI dicek dengan membukanya, bukan dengan menilai formatnya.
-4. Kutip hanya yang teksnya benar-benar dibaca (minimal bagian yang dikutip); jangan mengutip abstrak seolah membaca naskah penuh, apalagi mengutip dari sitasi orang lain tanpa membuka sumber aslinya (kalau terpaksa: "A (2019) dalam B (2023)").
-5. Angka/statistik selalu dengan tahun data dan lembaga: "(BPS, 2025)", dan diverifikasi sama ketatnya.
+1. **Batas sumber:** jika diminta "hanya dari bahan ini", jangan tambahkan sumber lain. Bedakan pemformatan metadata pengguna dari verifikasi isi publikasi.
+2. **Identitas:** cocokkan judul, penulis, tahun, dan penerbit dengan halaman penerbit atau dokumen asli. Jika ada DOI, cek tujuannya dan cocokkan dengan publikasi yang dimaksud. Tidak semua sumber punya DOI atau halaman.
+3. **Isi:** cocokkan tiap klaim dengan bagian, tabel, atau halaman yang sudah dibaca. Periksa sampel, satuan, periode, dan jenis hubungan. Jangan mengaku membaca naskah lengkap jika hanya abstraknya tersedia.
+4. **Kutipan:** pertahankan redaksi dan posisi kutipan. Jika hanya membaca sumber sekunder, nyatakan pengutipan tidak langsung menurut pedoman tujuan. Jangan mengaku telah membuka sumber asli.
+5. **Kekurangan:** jangan melengkapi data dari ingatan. Pada draf kerja, tandai `[RUJUKAN DIPERLUKAN: klaim yang perlu diperiksa]` bila diizinkan. Untuk naskah final, hapus atau batasi klaim yang tak didukung, atau minta data yang menentukan.
 
 ## Gaya sitasi
 
-- Ikuti gaya selingkung jurnal/kampus target. Tanpa informasi itu: **APA edisi terbaru**, sebutkan asumsinya.
-- Yang paling sering salah di APA Indonesia: "dkk." vs "et al." (ikuti pedoman target; APA asli memakai et al.), tanda "&" vs "dan" (dalam kurung: &; dalam kalimat: dan), urutan alfabetis daftar pustaka, kapitalisasi judul artikel di daftar pustaka (gaya APA: hanya kata pertama + nama diri; ini aturan gaya sitasi, berbeda dari judul naskah yang mengikuti EYD V atau gaya selingkung jurnal).
-- Konsistensi total: satu gaya untuk semua entri. Sarankan Mendeley/Zotero; banyak jurnal Indonesia mewajibkannya.
-- Sitasi dalam teks harus 1:1 dengan daftar pustaka: semua yang dikutip ada di daftar; semua di daftar dikutip.
+- Ikuti pedoman tujuan atau gaya konsisten naskah. Tanpa keduanya, pilihan paket untuk daftar baru ialah APA edisi ke-7.
+- Periksa *dkk.* vs *et al.*, *dan* vs `&`, urutan penulis, alfabetisasi, dan kapitalisasi judul sesuai gaya yang dipilih. Jangan memecah nama Indonesia menjadi nama depan dan keluarga berdasarkan posisi kata semata; ikuti metadata publikasi.
+- Cocokkan sitasi dengan daftar pustaka dua arah sesuai pedoman. Untuk sumber sekunder, masukkan sumber yang benar-benar dibaca. Jangan menambahkan entri untuk komunikasi pribadi yang tidak dapat diakses pembaca bila gaya tidak memintanya.
 
 ## Bagian pendukung
 

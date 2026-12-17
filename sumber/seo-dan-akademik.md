@@ -20,6 +20,12 @@ Dipakai untuk: bahasa-seo (perilaku pencarian, intent, on-page, helpful content)
 
 ## SEO: on-page & featured snippet
 
+Dokumentasi Google Search Central yang diperiksa 17 Desember 2026:
+
+- [Title links](https://developers.google.com/search/docs/appearance/title-link) dan [snippets](https://developers.google.com/search/docs/appearance/snippet) [P] · tidak ada batas karakter resmi untuk judul dan deskripsi. Tampilan disesuaikan dengan lebar perangkat; cuplikan terutama berasal dari isi halaman.
+- [Featured snippets](https://developers.google.com/search/docs/appearance/featured-snippets) [P] · tidak ada jumlah kata yang menjamin cuplikan pilihan.
+- [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) [P] · tidak ada jumlah ideal subjudul atau panjang wajib; susunan semantis membantu pembaca. Nilai 50–60 dan 120–158 karakter dari sumber sekunder berikut hanya patokan redaksi.
+
 - https://www.scalenut.com/blogs/meta-title-length-best-practices-2026 [S] · title 50-60 karakter / ±600 px
 - https://lettercounter.org/blog/title-tag-length-seo-guide/ [S]
 - https://lettercounter.org/blog/meta-description-length-seo-guide/ [S] · meta 120-158 karakter; ±120 aman di ponsel
@@ -72,6 +78,10 @@ Dipakai untuk: bahasa-seo (perilaku pencarian, intent, on-page, helpful content)
 - Bukti frekuensi klise "era globalisasi" di pembuka Latar Belakang (repositori skripsi): https://eprints.uny.ac.id/24764/3/3.BAB%20I.pdf · https://eskripsi.usm.ac.id/files/skripsi/B11A/2017/B.131.17.0083/B.131.17.0083-04-BAB-I-20220224101046.pdf · https://digilib.unimed.ac.id/id/eprint/26450/2/08.%20BAB%20I%20%20SUNDARI%20SYAHPUTRI%20HASIBUAN%20NIM%201133351012.pdf · https://repo.undiksha.ac.id/13938/3/1911031027-BAB%201%20PENDAHULUAN.pdf · http://scholar.unand.ac.id/19341/2/2%20BAB%20I%20Syaijiba.pdf · https://repository.unpas.ac.id/13186/4/BAB%20I%20PEMBAHASAN.pdf · https://eprints.ums.ac.id/41758/4/BAB%20I%20PENDAHULUAN.pdf [A]
 
 ## Akademik: struktur IMRaD & sitasi
+
+- [ICMJE: Preparing a Manuscript for Submission to a Medical Journal](https://www.icmje.org/recommendations/browse/manuscript-preparation/preparing-for-submission.html) [P] · bagian statistik dan hasil: laporkan besaran, ketidakpastian, dan jumlah absolut bila tersedia; jangan bergantung pada nilai *p* saja. Konteksnya jurnal medis, bukan aturan semua disiplin.
+- [STROBE: studi potong lintang](https://www.strobe-statement.org/download/strobe-checklist-cross-sectional-studies-pdf/) [P] · butir 16–21: estimasi, presisi, keterbatasan, interpretasi, dan generalisasi. Gunakan sesuai rancangan penelitian.
+- [APA Style: Reference Examples](https://apastyle.apa.org/style-grammar-guidelines/references/examples) dan [Personal Communications](https://apastyle.apa.org/style-grammar-guidelines/citations/personal-communications) [P] · format menurut jenis sumber, pengecualian untuk komunikasi pribadi yang tidak dapat diakses pembaca. APA edisi ke-7 adalah pilihan paket bila tidak ada pedoman lain.
 
 - https://penerbitdeepublish.com/publikasi/mengenal-format-imrad-dalam-penulisan-artikel-jurnal-dan-cara-menyusunnya/ [S]
 - https://blog.publikasiindonesia.id/struktur-artikel-jurnal-ilmiah-imrad/ [S]

@@ -2,7 +2,7 @@
 
 ## Kerangka (pakai diam-diam)
 
-Kerangka membantu menyusun, tetapi **nama kerangka tidak boleh muncul di output**, dan hasilnya tidak boleh terbaca seperti formulir yang diisi.
+Pilih satu kerangka bila membantu. Jangan tampilkan nama kerangka atau label tahap kecuali diminta. Semua angka, penawaran, dan fitur di sini bersifat ilustratif, bukan fakta yang boleh ditempel pada produk pengguna.
 
 **AIDA**, untuk iklan, caption penawaran, halaman promo:
 1. *Attention*: hook spesifik (angka, pertanyaan menusuk, kontras).
@@ -17,7 +17,7 @@ Kerangka membantu menyusun, tetapi **nama kerangka tidak boleh muncul di output*
 
 **BAB** (*Before-After-Bridge*), untuk cerita transformasi: kondisi sebelum, lalu sesudah, lalu jembatannya (produk). Kuat untuk testimoni dan studi kasus.
 
-**HSO** (*Hook-Story-Offer*), format dominan konten media sosial, video pendek, dan email personal di Indonesia:
+**HSO** (*Hook-Story-Offer*), pilihan untuk konten media sosial, video pendek, dan email personal:
 1. *Hook*: 1–2 kalimat pertama yang menghentikan scroll (masalah relate, fakta mengejutkan, atau kontras tajam).
 2. *Story*: situasi atau adegan mikro singkat (1–3 kalimat) yang membuat pembaca merasa dipahami; bukan dongeng fiktif panjang.
 3. *Offer*: bagaimana produk mengatasi situasi tersebut + manfaat nyata + satu CTA jelas.
@@ -38,7 +38,7 @@ Kelemahan paling kentara pada copywriting buatan AI adalah jembatan transisi yan
    - ✅ *"Mulai hari ini, Kasirin langsung merekap omzet harian ke ponselmu tanpa perlu buku catatan."*
 2. **Kontras kondisi (*Before vs After*):** Tunjukkan perubahan nyata pada situasi pembaca.
    - ❌ *"Tak perlu pusing lagi dengan antrean kasir yang mengular karena kami menghadirkan kemudahan transaksi."*
-   - ✅ *"Dulu jam makan siang kasir selalu sibuk cari uang kembalian. Sekarang pembeli tinggal scan QRIS, uang pas langsung masuk."*
+   - ✅ *"Pembeli bisa bayar lewat QRIS. Kamu nggak perlu cari uang kembalian."*
 3. **Mekanisme wajar:** Jelaskan fungsi produk tanpa memuji diri sendiri dengan kata sifat muluk.
    - ❌ *"Inilah bukti nyata komitmen kami dalam menghadirkan solusi terbaik bagi Anda."*
    - ✅ *"Semua pesanan otomatis tersambung ke printer dapur begitu tombol bayar ditekan."*
@@ -55,27 +55,28 @@ Pola dominan CTA Indonesia: **verba imperatif + (sekarang / batas waktu / insent
 | Hubungi | "Chat kami di WhatsApp, dibalas <1 jam kerja" · "DM 'MAU' untuk katalognya" |
 | Unduh | "Unduh templatnya gratis" · "Simpan checklist-nya" |
 
-Aturan: satu materi satu CTA; CTA menyebut hasil/nilai, bukan mekanik kosong ("Klik di sini" saja itu lemah); urgensi hanya yang nyata.
+Untuk penawaran, pilih satu ajakan utama yang menyebut hasil atau tindakan. Jangan mengambil angka, tenggat, kanal, dan janji dari bank contoh jika tidak ada di brief. Slogan dan pengumuman boleh tanpa ajakan.
 
 ## Aturan klaim & superlatif (Etika Pariwara Indonesia)
 
-EPI Amandemen 2020, Bab III.A butir 1.2.2: "Iklan tidak boleh menggunakan kata-kata superlatif seperti 'paling', 'nomor satu', 'top', atau kata-kata berawalan 'ter', dan/atau yang bermakna sama, kecuali jika disertai dengan bukti yang dapat dipertanggungjawabkan." Bukti berarti survei atau riset dari lembaga independen yang kredibel. EPI adalah kode etik industri (Dewan Periklanan Indonesia), tetapi klaim menyesatkan juga bisa dijerat UU Perlindungan Konsumen. Preseden: Garnier, klaim "No 1 Micellar Water di Indonesia" tanpa sumber data, dinyatakan melanggar.
+[Etika Pariwara Indonesia, Amandemen 2020](https://p3i-pusat.com/wp-content/uploads/2025/10/Etika-Pariwara-Indonesia-Amandemen-ed2020.pdf) adalah kode etik industri dari Dewan Periklanan Indonesia. Ringkasan Bab III.A.1.2 dan penjelasannya:
 
-Praktiknya:
+| Klaim iklan | Syarat sebelum digunakan |
+|---|---|
+| *Paling, nomor satu, top, terlaris* (1.2.2) | Bukti yang dapat dipertanggungjawabkan berupa survei atau riset lembaga independen kredibel. Cocokkan kategori, wilayah, periode, dan sumber. Awalan *ter-* pada *terbuat* bukan klaim unggul. |
+| *100%, murni, asli* untuk kandungan atau mutu (1.2.3.a) | Minta bukti yang sesuai dengan klaim, misalnya keterangan resmi laboratorium. |
+| *Halal* (1.2.3.b–c) | Perlu sertifikat halal resmi dari lembaga berwenang; jangan mengeksploitasi labelnya. |
+| *Satu-satunya, hanya, cuma* untuk klaim keunikan (1.2.3.e) | Jelaskan dan buktikan dalam hal apa produk itu satu-satunya. Bedakan dari pembatas biasa, misalnya *hanya pada hari Senin*. |
+| *Gratis, cuma-cuma* (1.2.3.f) | Jangan digunakan bila ada biaya lain yang harus dibayar konsumen. Jangan menyamarkan biaya wajib di catatan kecil. |
 
-1. Superlatif hanya dengan sumber yang ikut ditulis: "Merek pembersih wajah terlaris di Shopee kategori X, semester I 2026 (data Compas)."
-2. Tanpa data, turunkan jadi klaim spesifik yang benar: "dipakai 4.200 klinik di 30 provinsi".
-3. Klaim hasil (kesehatan, kosmetik, finansial) hanya yang terdokumentasi; sertakan kualifikasi jujur ("hasil uji pada 33 responden selama 28 hari").
-4. Kata yang kena aturan: terbaik, termurah, terlengkap, tercepat, paling…, no. 1, satu-satunya, dijamin.
-5. "Diskon s.d. 70%": pastikan memang ada barang di 70%. Diskon maksimal yang hanya berlaku untuk satu barang yang sulit ditemukan itu menyesatkan.
-6. Kata lain yang diatur EPI (butir 1.2.3 menurut sumber sekunder; cek dokumen EPI untuk kampanye besar): *100%, murni, asli* harus bisa dibuktikan; *halal* hanya untuk produk bersertifikat resmi; *satu-satunya, hanya, cuma* harus menyebut dalam hal apa; *gratis* dan *cuma-cuma* tidak boleh dipakai bila konsumen masih membayar biaya lain.
+Untuk diskon, jangan ubah *hingga 70%* menjadi *70% untuk semua produk*. Untuk klaim hasil, jangan memperluas temuan uji terbatas menjadi jaminan bagi setiap pelanggan. Tanpa bukti, kembali ke fitur atau mekanisme yang benar-benar diberikan.
 
 ## Email marketing
 
 - **Subjek: ±30–45 karakter yang terbaca di ponsel.** Spesifik menang dari misterius: "Tagihan hostingmu turun Rp40 ribu" mengalahkan "Kabar baik untukmu 🎉". Jangan clickbait. Subjek adalah janji; isi yang tidak menepatinya berujung unsubscribe.
 - **Preheader** (teks abu setelah subjek): lanjutan subjek, bukan pengulangan. Subjek "Kelas batch 12 dibuka" + preheader "Kurikulum baru: 6 studi kasus nyata, mulai 14 September".
 - Satu email satu tujuan satu CTA (tombol, bukan hanya tautan bawah).
-- Pembuka langsung ke urusan; jangan "Semoga email ini menemukan Anda dalam keadaan sehat" (kalque *I hope this email finds you well*).
+- Buka dengan tujuan email. "Semoga email ini menemukan Anda dalam keadaan sehat" adalah terjemahan harfiah yang janggal dari *I hope this email finds you well*.
 - Sapaan konsisten dengan kanal lain merek; email resmi cenderung *Anda*.
 - Paragraf 1–3 kalimat; email panjang harus layak panjangnya (cerita/studi kasus), bukan padding.
 - Kaki email transaksional: jelas, tanpa basa-basi; sertakan langkah kalau terjadi masalah ("Tidak merasa memesan? Balas email ini.").
@@ -86,7 +87,7 @@ Praktiknya:
 2. Tidak jelas menulis untuk siapa.
 3. Headline/hook lemah; isi bagus pun tak terbaca.
 4. Menjual fitur, bukan manfaat.
-5. CTA tidak ada, atau ada tiga.
+5. Penawaran memerlukan respons, tetapi tindakannya tidak jelas atau terlalu banyak.
 6. Menjelaskan *apa*, tidak menjelaskan *bagaimana* (pengguna baru bingung mulai dari mana).
 7. Istilah tidak konsisten ("barang" bertukar dengan "produk").
 8. Register tidak konsisten (badan formal, tombol gaul).
@@ -105,8 +106,13 @@ Praktiknya:
 > ❌ Subjek: "Solusi Terbaik untuk Kebutuhan Digital Perusahaan Anda!!"
 > "Di era digital yang terus berkembang, website merupakan hal yang sangat krusial. Kami hadir sebagai solusi terpercaya untuk membawa bisnis Anda ke level berikutnya…"
 
-> ✅ Subjek: "Situs [NamaPT] bisa 2× lebih cepat: audit gratis"
-> "Halo Pak Raka, kami mengecek [namadomain].com: skor kecepatan selulernya 41/100, dan 63% pengunjung datang dari ponsel. Kami biasa menaikkan skor ke 85+ dalam tiga minggu. Contoh terbaru: [klien], dari 38 ke 91. Mau kami kirim auditnya? Balas 'mau', tim kami kirim dalam 2 hari kerja."
+Bahan ilustrasi: audit tampilan situs di ponsel, hasil berupa daftar halaman lambat dan saran perbaikan. Calon klien membalas email untuk menjadwalkan audit.
+
+> ✅ Subjek: Audit tampilan situs Anda di ponsel
+>
+> Kami memeriksa kecepatan halaman situs Anda saat dibuka di ponsel. Anda akan menerima daftar halaman yang lambat beserta saran perbaikannya.
+>
+> Untuk menjadwalkan audit, silakan balas email ini.
 
 **Tagline:**
 

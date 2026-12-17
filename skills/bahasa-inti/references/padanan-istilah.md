@@ -1,17 +1,17 @@
 # Padanan Istilah Asing → Indonesia
 
-Prinsip Ivan Lanin: padanan yang baik itu maknanya tepat, bentuknya ringkas, konotasinya baik, bunyinya sedap, dan sesuai kaidah; **penentu akhirnya adalah penerimaan pemakai**. Jangan mengganti istilah asing dengan padanan yang lebih asing lagi: *tetikus* dan *peladen* memang resmi, tetapi membuat pembaca berhenti membaca.
+Prinsip Ivan Lanin: padanan yang baik itu maknanya tepat, bentuknya ringkas, konotasinya baik, bunyinya sedap, dan sesuai kaidah. **Pertimbangkan penerimaan pemakai.** Tiga kelompok di sini adalah saran redaksi untuk pembaca umum, bukan label KBBI, hasil survei, atau kewajiban nasional. Glosarium yang ditetapkan pengguna dan nama menu yang benar-benar tampil didahulukan.
 
 ## Aturan pakai
 
-1. Status **LAZIM** → selalu pakai padanannya, di semua ragam. Menulis *download* padahal *unduh* sudah lazim adalah xenoglosofilia.
+1. Status **LAZIM** → utamakan padanannya jika maknanya tepat. *Download* sebagai tindakan menjadi *unduh*, tetapi tombol bernama "Download" tetap disebut sesuai tampilannya.
 2. Status **TUMBUH** → pakai di ragam resmi/konsultatif; di ragam santai boleh tetap istilah asing (*miring*) bila padanan terasa kaku bagi audiens.
-3. Status **KAKU** → jangan pakai, kecuali diminta atau untuk instansi yang mewajibkannya; pakai istilah asing (*miring*) atau frasa Indonesia biasa.
-4. Istilah asing yang dipertahankan dan belum terserap KBBI → tulis *miring*. Yang sudah diserap (akun, konten, fitur, hoaks) → tegak.
+3. Status **KHUSUS** → pertimbangkan kebiasaan pembaca. *Peladen* bisa lebih tepat untuk pembaca yang memang memakai istilah itu.
+4. Istilah asing yang belum terserap → tulis *miring* bila medium mendukung. Yang sudah diserap (akun, konten, fitur, hoaks) → tegak. Jangan memiringkan nama diri atau merek.
 5. Ranah niaga digital punya pinjaman ternaturalisasi (*checkout, cashback, e-wallet, DM, scan QRIS*); di konten pemasaran santai, memaksakan padanan justru mengganggu. Lihat aturan campur kode di `bahasa-marketing`.
 6. Ragu? Periksa PASTI (pasti.kemendikdasmen.go.id) atau KBBI; jangan mengarang padanan sendiri.
 
-## LAZIM: selalu pakai
+## LAZIM: pilihan awal
 
 | Asing | Padanan |
 |---|---|
@@ -30,7 +30,7 @@ Prinsip Ivan Lanin: padanan yang baik itu maknanya tepat, bentuknya ringkas, kon
 | update (n/v) | pembaruan / memperbarui |
 | feedback | umpan balik / masukan |
 | deadline | tenggat |
-| review | ulasan |
+| review | ulasan (produk), tinjauan (pustaka), telaah (naskah), periksa (sebelum mengirim) |
 | follower | pengikut |
 | netizen | warganet |
 | hoax | hoaks |
@@ -83,13 +83,13 @@ Prinsip Ivan Lanin: padanan yang baik itu maknanya tepat, bentuknya ringkas, kon
 | traffic (web) | kunjungan / lalu lintas | |
 | conversion | konversi | serapan sah |
 
-## KAKU: jangan pakai (kecuali diminta)
+## KHUSUS: pilih menurut pembaca
 
-| Asing | Padanan resmi yang kaku | Pakai saja |
+| Asing | Padanan yang mungkin ditemui | Alternatif |
 |---|---|---|
 | mouse | tetikus | *mouse* |
 | server | peladen | server (sudah umum dipahami) |
-| slide | salindia | *slide* / salindia hanya untuk instansi yang mewajibkan |
+| slide | salindia | *slide* / halaman presentasi |
 | e-commerce | niaga-el | e-commerce / perdagangan elektronik |
 | FAQ | SSD (soal sering ditanya) | Tanya jawab / FAQ |
 | appetizer | umpan tekak | hidangan pembuka |
@@ -98,9 +98,11 @@ Prinsip Ivan Lanin: padanan yang baik itu maknanya tepat, bentuknya ringkas, kon
 | hotspot | kawasan bersinyal | *hotspot* |
 | metaverse | metamesta | *metaverse* |
 
-## Kalque yang harus dihindari (terjemahan harfiah Inggris)
+## Terjemahan harfiah yang perlu ditinjau
 
-| Kalque | Bahasa Indonesia yang wajar |
+Gunakan alternatif hanya jika maknanya setara. "Kasir menutup buku pada akhir hari kerja" menyatakan waktu yang nyata. "Di mana rapatnya?" dan "Saya belum tahu yang mana milik Rani" bukan kesalahan.
+
+| Kalke yang janggal | Bahasa Indonesia yang wajar |
 |---|---|
 | sosial media | media sosial |
 | "yang mana" / "di mana" sebagai penghubung | yang / tempat / saat |

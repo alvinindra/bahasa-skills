@@ -1,5 +1,6 @@
 {
   "name": "bahasa-skills",
+  "description": "Lima skill untuk menulis dan menyunting bahasa Indonesia, dari pesan singkat hingga karya ilmiah.",
   "owner": {
     "name": "Alvin Indra"
   },
@@ -7,7 +8,7 @@
     {
       "name": "bahasa-skills",
       "source": "./",
-      "description": "Paket skill penulisan bahasa Indonesia bermutu dan bebas AI slop: aturan inti, marketing & media sosial, website & UX writing, konten SEO, dan karya ilmiah."
+      "description": "Menulis, menyunting, meringkas, menerjemahkan, dan memeriksa naskah bahasa Indonesia. Panduan EYD V, ragam, pemasaran, teks antarmuka, SEO, dan karya ilmiah."
     }
   ]
 }

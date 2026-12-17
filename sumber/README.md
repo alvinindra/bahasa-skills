@@ -1,6 +1,6 @@
 # Sumber
 
-Folder ini mendokumentasikan semua rujukan yang dicari dan dipakai saat menyusun paket bahasa-skills (riset pertama 1 Agustus 2026 lewat empat penelusuran web; riset kedua 21 November 2026 untuk memverifikasi kaidah ke sumber primer dan memperbarui penanda slop). Tujuannya dua: transparansi (tiap aturan bisa dilacak asal-usulnya) dan pemeliharaan (saat memperbarui skill, mulai dari sini).
+Folder ini mencatat rujukan penyusunan paket. Riset awal berlangsung pada 1 Agustus 2026, disusul pemeriksaan kaidah dan pola klise pada 21 November. Pada 17 Desember 2026, peninjauan berfokus pada butir EYD V, lema KBBI terpilih, etika iklan, aksesibilitas, panduan pencarian, dan pelaporan penelitian. Catatan lama dipertahankan untuk penelusuran; tidak semua tautan lama diperiksa ulang.
 
 | Berkas | Isi | Dipakai di skill |
 |---|---|---|
@@ -19,5 +19,6 @@ Folder ini mendokumentasikan semua rujukan yang dicari dan dipakai saat menyusun
 
 1. Klaim kebahasaan diverifikasi ke kbbi.kemendikdasmen.go.id, ejaan.kemendikdasmen.go.id, atau pasti.kemendikdasmen.go.id sebelum diubah di skill.
 2. Tiap berkas mencantumkan "catatan keandalan": butir yang sumbernya lemah atau bertentangan. Jangan menghapus catatan itu; perbarui bila ada bukti baru.
-3. Daftar frasa AI-slop bahasa Indonesia sebagian besar bersifat kualitatif (belum ada studi korpus Indonesia). Kalau kelak ada studi frekuensi kata untuk korpus Indonesia, jadikan dasar revisi frasa-terlarang.md.
-4. Pola baru di frasa-terlarang.md yang bisa dikenali dari kata ditambahkan juga ke `skills/bahasa-inti/scripts/periksa.py` beserta satu kasus uji di `tests/test_periksa.py`. Jalankan `python3 -m unittest discover -s tests` sebelum merilis.
+3. Pola klise adalah penilaian redaksi, bukan bukti kepengarangan. Bedakan kaidah bahasa, saran genre, dan dugaan tentang perilaku pembaca. Jangan menjadikan panjang judul, jumlah subjudul, atau pilihan gaya sebagai aturan resmi tanpa sumber.
+4. Untuk setiap pola baru di pemeriksa, uji contoh bermasalah **dan** pemakaian sah yang mirip. Jika penilaian tergantung makna, gunakan TINJAU atau serahkan kepada penyunting. Jalankan `python3 -m unittest discover -s tests` sebelum merilis.
+5. [Studi paket](../penelitian/laporan.md) menyoroti klaim tambahan di luar bahan, misalnya aturan hukum yang belum diperiksa. Itulah dasar pemeriksaan balik terhadap brief. Jangan mengubah pemeriksa beku atau keluaran studi saat memperbarui panduan.

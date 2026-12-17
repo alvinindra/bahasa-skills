@@ -1,5 +1,7 @@
 # Contoh penggunaan: tanpa dan dengan bahasa-skills
 
+> **Arsip percobaan Agustus 2026.** Untuk panduan saat ini, lihat [delapan contoh GPT-6.3 Astra](CONTOH-ASTRA.md). Angka dan penilaian di bawah mengikuti aturan saat percobaan, bukan jaminan mutu atau peringkat model. [Studi v1.4.0](penelitian/laporan.md) tidak menemukan selisih yang signifikan. Dalam contoh 1, menu aktivasi, kebutuhan alat tambahan, dan uang yang diterima utuh tidak dapat dipastikan dari brief. Dalam contoh 2, panjang judul adalah patokan redaksi, bukan batas resmi Google. Naskah dan hitungan historis tetap dipertahankan.
+
 Enam belas percobaan dijalankan pada 2 Agustus 2026 lewat subagent Claude Code: prompt pengguna yang sama persis dikerjakan tanpa dan dengan skill (untuk prompt contoh 1, dua model juga diuji kondisi pembanding "instruksi generik"), lalu setiap keluaran diperiksa terhadap Pemeriksaan Wajib [bahasa-inti](skills/bahasa-inti/SKILL.md) plus pemeriksaan tambahan kategorinya. Dokumen ini memuat keluaran mentahnya, temuan pemeriksaannya, dan perbandingan lintas model.
 
 | Kondisi | Instruksi yang diterima model |

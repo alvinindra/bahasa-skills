@@ -1,38 +1,39 @@
 ---
 name: bahasa-seo
-description: "Menulis konten SEO berbahasa Indonesia yang naik peringkat tanpa jadi sampah mesin pencari: artikel blog, riset kata kunci, search intent, title tag, meta description, struktur heading H1-H2-H3, featured snippet, optimasi konten lama. WAJIB dipakai saat pengguna meminta 'artikel SEO', 'konten blog', 'riset keyword', 'meta description', 'optimasi artikel', 'content plan/pilar konten', atau konten organik apa pun yang menargetkan pencarian Google berbahasa Indonesia. (Indonesian SEO content writing.)"
+description: "Gunakan untuk menulis, menyunting, atau mengaudit konten pencarian berbahasa Indonesia: artikel SEO, blog yang menyasar kueri, riset kata kunci, search intent, judul, title tag, meta description, struktur heading, dan rencana konten organik. Tidak semua artikel atau opini memerlukan SEO."
 ---
 
 # Bahasa SEO
 
-Skill ini menumpuk di atas `bahasa-inti`: semua larangan dan pemeriksaan di sana berlaku penuh, termasuk pemeriksa otomatis `../bahasa-inti/scripts/periksa.py`. Artikel SEO adalah tempat AI slop paling sering lahir, jadi di sini aturannya justru paling ketat. Baca [../bahasa-inti/references/frasa-terlarang.md](../bahasa-inti/references/frasa-terlarang.md) sebelum menulis artikel penuh; untuk judul, meta, atau satu paragraf, L1 sampai L10 dan pemeriksa otomatis (dengan `--seo`) cukup.
+Baca [bahasa-inti](../bahasa-inti/SKILL.md) untuk mode, batas bahan, dan pemeriksaan akhir. Untuk artikel penuh atau audit gaya, lihat [pola klise](../bahasa-inti/references/frasa-terlarang.md). Tambahkan `--seo` saat memeriksa judul, bukan untuk paragraf atau deskripsi saja.
 
-Prinsip yang menggantikan semua trik: **tulis untuk manusia dulu; Google menghukum konten yang dibuat untuk mesin.** Dokumen resmi Google (helpful content) menyebut tanda konten bermasalah, antara lain: hanya merangkum yang sudah ditulis orang lain tanpa nilai tambah, produksi massal, dan **menulis demi mencapai jumlah kata tertentu**. Maka di skill ini:
+**Jawab kebutuhan pembaca.** Tulis hanya bagian yang diminta. Untuk judul dan pembuka, jangan tambahkan artikel lengkap, daftar kata kunci, atau laporan optimasi.
 
-- **Tidak ada target jumlah kata.** Panjang mengikuti isi. Artikel 600 kata yang menjawab tuntas mengalahkan 2.000 kata berisi pengulangan.
-- **Tidak menulis artikel yang tidak menambah apa pun.** Sebelum menulis, jawab: apa yang artikel ini punya dan tidak dimiliki 10 hasil teratas (data sendiri, pengalaman nyata, contoh lokal, angka terbaru)? Tidak ada jawaban berarti jangan langsung menulis; sarankan sudut baru ke pengguna. Tanpa akses ke hasil pencarian, ambil sudut dari materi pengguna, catat sebagai asumsi, dan jangan mengaku sudah membandingkan pesaing.
+- **Panjang mengikuti tugas.** Penuhi batas pengguna atau penerbit. Jangan menambah kata untuk mengejar angka yang diduga disukai mesin pencari.
+- **Tentukan apa yang berguna.** Contohnya langkah yang bisa dicoba, perbandingan syarat, atau penjelasan satu kekeliruan umum. Tanpa akses ke hasil pencarian, jangan mengaku sudah membandingkan pesaing.
+- **Batasi klaim.** Jika bahan dibatasi, gunakan hanya bahan itu. Tanpa tarif resmi, jangan menyisipkan tarif, nomor peraturan, atau prosedur dari ingatan. Ganti janji "daftar tarif terbaru" dengan isi yang bisa dipenuhi, misalnya "Cara Mengecek Biaya Balik Nama Motor di Samsat".
 
 ## Empat keputusan sebelum menulis
 
-1. **Kata kunci utama + variannya**: dari pengguna, atau usulkan dengan menyebut asumsinya (tanpa akses data volume, sebut bahwa angka perlu diverifikasi di tool).
-2. **Search intent**: tentukan dari bentuk kuerinya; intent menentukan format halaman:
+1. **Kata kunci utama dan varian**: gunakan kueri pengguna atau usulkan sebagai hipotesis. Jangan membuat angka volume, tren, atau persaingan bila data tidak tersedia.
+2. **Maksud pencarian**: baca kueri utuh. Kata penanda berikut adalah petunjuk, bukan penentu tunggal:
 
-| Intent | Penanda kueri Indonesia | Format yang menang |
+| Maksud | Penanda kueri Indonesia | Format yang mungkin |
 |---|---|---|
 | Informasional | cara, apa itu, kenapa, contoh, panduan | Artikel/panduan |
 | Komersial | terbaik, review, vs, rekomendasi, kelebihan kekurangan | Daftar perbandingan, ulasan |
-| Transaksional | harga, beli, promo, murah, terdekat, jasa, paket | Halaman produk/layanan, **bukan artikel blog** |
+| Transaksional | beli, promo, pesan, terdekat, jasa, paket | Halaman produk atau layanan |
 | Navigasional | nama merek | Halaman resmi merek |
 
-Menulis artikel blog untuk kueri transaksional adalah salah format; sarankan halaman layanan.
+"Harga paket kursus di X" bisa mengarah ke daftar harga. "Cara menghitung harga jual kue" membutuhkan panduan. Jangan mengganti artikel dengan halaman penjualan karena satu kata.
 
-3. **Ragam kata kunci: tulis seperti orang mencari.** Orang Indonesia mengetik "hp" (bukan "ponsel"); "cara bikin" dan "cara membuat" dua-duanya hidup. Kata kunci mengikuti yang diketik pengguna (verifikasi lewat Google Autocomplete/People Also Ask); **prosa di sekitarnya tetap rapi dan baku**. Kata kunci nonbaku boleh tampil apa adanya di judul/heading bila memang bentuk dominan ("HP 2 jutaan terbaik"); jangan dikorbankan jadi kaku ("telepon seluler dua jutaan").
+3. **Bahasa pencari**: "hp" dan "ponsel", "cara bikin" dan "cara membuat" adalah varian yang bisa diuji. Jangan mengklaim satu bentuk lebih populer tanpa data. Dalam prosa, pakai bahasa pembaca dan ragam situs.
 4. **Pembaca dan pengetahuannya**: artikel "apa itu SEO" dan "audit teknikal" berbeda kedalaman; jangan menjelaskan hal dasar di artikel lanjutan. Blog bersapaan *kamu* memakai ragam santai yang rapi: kata baku, kalimat luwes, tanpa partikel percakapan (*sih, dong, banget*) kecuali merek memang begitu.
 
 ## Struktur artikel
 
-- **Pembuka = jawaban, bukan janji.** Kalimat pertama langsung menjawab/merangkum inti (ini juga yang dikutip untuk featured snippet). Terlarang: "Dalam artikel ini kita akan membahas…", "Di era digital…". Contoh untuk kueri "cara membuat website": "Membuat situs sendiri butuh tiga hal: domain, hosting, dan CMS. Total biaya mulai Rp300 ribuan per tahun."
-- **Satu H1** untuk judul. **H2** untuk subtopik utama (minimal 3, urutan logis mengikuti alur pengerjaan/pemahaman, bukan acak). **H3** untuk rincian di dalam H2. Jangan lompat level.
+- **Pembuka menjawab kueri.** Untuk "cara menghitung harga per lembar", buka dengan "Bagi harga satu paket dengan jumlah lembar di dalamnya." Jika jawaban bergantung pada syarat, sebut syaratnya di awal.
+- **Susunan yang mudah dipindai.** Umumnya satu H1 untuk judul, H2 untuk subtopik, H3 untuk rincian. Ikuti hierarki isi demi navigasi; tidak ada jumlah minimal H2. Jangan menambah H1 bila judul sudah disediakan sistem.
 - Judul dan subjudul memakai satu gaya kapital: ikuti gaya situs; tanpa informasi, pakai kaidah EYD V (kapital tiap kata kecuali kata tugas seperti *di, dan, untuk, dengan*). Subjudul informatif, boleh memuat varian kata kunci **bila wajar**. Heading yang semuanya dijejali kata kunci adalah keyword stuffing modern.
 - Tiap seksi H2 membawa informasi baru. Seksi yang hanya memparafrasakan seksi lain dihapus.
 - **Penutup**: keputusan, langkah berikutnya, atau ringkasan keputusan. Bukan "Demikianlah…", bukan mengulang semua isi.
@@ -40,23 +41,25 @@ Menulis artikel blog untuk kueri transaksional adalah salah format; sarankan hal
 
 ## On-page
 
+Angka panjang di bawah adalah **patokan redaksi**, bukan batas resmi Google. Tampilan bergantung pada lebar perangkat. Judul dan cuplikan yang tampil bisa berbeda dari usulan penulis.
+
 | Elemen | Aturan |
 |---|---|
-| Title tag | 50–60 karakter (permintaan "judul artikel" tanpa keterangan: buat satu judul ≤60 karakter yang bisa dipakai sebagai H1 sekaligus title tag); kata kunci di depan; menyebut nilai spesifik; tidak clickbait. "Harga Website Company Profile 2026 + Rincian Biayanya" |
-| Meta description | 120–158 karakter (±120 aman di ponsel); aktif; kata kunci wajar; janji yang ditepati isi |
-| URL/slug | pendek, kata kunci, tanpa kata tugas: /harga-website-company-profile |
-| 100 kata pertama | memuat kata kunci utama secara alami, karena memang membahasnya, bukan disisipkan |
-| Gambar | nama berkas + alt deskriptif (alt adalah deskripsi gambar untuk yang tak melihatnya, bukan slot kata kunci) |
+| Title tag | Ringkas, unik, topik jelas di depan bila wajar. Sekitar 50–60 karakter bisa dipakai untuk draf; jangan pangkas informasi penting hanya untuk lolos hitungan. |
+| Meta description | Ringkas isi spesifik halaman. Sekitar 120–158 karakter bila membantu, tanpa mengulang judul atau menjanjikan hal yang tidak dibahas. |
+| URL/slug | Pendek, deskriptif, dan mudah dibaca. Jangan mengubah URL lama hanya untuk menambah kata kunci. |
+| Pembuka | Sebut topik secara alami tanpa memaksakan kecocokan kata demi kata. |
+| Gambar | Teks alternatif sesuai fungsi: deskripsi singkat, tujuan tombol, atau `alt=""` untuk hiasan. |
 | Tautan | internal ke artikel/halaman terkait dengan anchor deskriptif; eksternal ke sumber data yang dikutip |
-| Featured snippet | jawaban langsung ±50 kata tepat di bawah heading berbentuk pertanyaan; langkah pakai daftar bernomor; perbandingan pakai tabel |
+| Cuplikan | Jawaban mandiri, langkah bernomor, atau tabel perbandingan bila sesuai. Tidak ada format yang menjamin cuplikan pilihan. |
 
 **Keyword stuffing dilarang di semua bentuknya**, termasuk bentuk modern: menumpuk varian kata kunci di heading, alt text, anchor internal, dan blok FAQ. Uji: baca nyaring; kalimat yang dibangun demi memuat kata kunci selalu terdengar janggal.
 
 ## E-E-A-T dalam praktik penulisan
 
-- Pengalaman nyata disebut eksplisit ("kami uji di 12 situs klien", "saat kami migrasikan…"), dan hanya bila benar; jangan mengarang pengalaman.
-- Klaim berangka + sumber bernama dan bertahun; "menurut penelitian" tanpa nama dilarang (aturan inti L8).
-- Penulis dan kredensialnya jelas (byline); sarankan ini bila situs pengguna belum punya.
+- Jangan mengarang pengalaman. Bedakan "kami menguji" dari "menurut spesifikasi produsen".
+- Sebut sumber, cakupan, dan periode untuk data eksternal. Angka contoh perhitungan harus dapat ditelusuri; jangan menyamarkannya sebagai statistik.
+- Bila relevan, jelaskan siapa penulisnya dan bagaimana informasi diperoleh. Jangan membuat nama atau kredensial. E-E-A-T bukan skor yang bisa dijanjikan.
 - Data cepat basi diberi penanda waktu: "per Agustus 2026".
 
 ## Larangan khusus SEO
@@ -74,22 +77,22 @@ Menulis artikel blog untuk kueri transaksional adalah salah format; sarankan hal
 
 > ❌ "Di zaman modern ini, website merupakan hal yang sangat penting bagi bisnis. Dalam artikel ini, kita akan membahas secara lengkap dan mendalam tentang cara membuat website. Tanpa berlama-lama lagi, yuk simak ulasannya!"
 
-> ✅ "Membuat situs bisnis sendiri butuh tiga komponen: domain (±Rp150 ribu/tahun), hosting (mulai Rp25 ribu/bulan), dan CMS seperti WordPress (gratis). Tujuh langkah di bawah membawa situsmu sampai tayang, termasuk kesalahan yang paling sering bikin pemula bayar dobel."
+> ✅ "Untuk membuat situs usaha, tentukan dulu apa yang perlu dilakukan pengunjung. Jika pelanggan hanya perlu melihat menu dan alamat warung, kamu bisa mulai dari satu halaman."
 
 > ❌ Meta: "Website adalah kumpulan halaman yang saling terhubung. Pelajari lebih lanjut tentang website di artikel ini yang membahas secara lengkap."
-> ✅ Meta: "Rincian biaya bikin website 2026: domain, hosting, desain, plus 7 langkah agar situsmu tayang dalam seminggu tanpa jasa mahal."
+> ✅ Meta untuk panduan yang memuat contoh tersebut: "Susun situs satu halaman untuk warungmu. Lihat contoh penempatan menu, harga, alamat, serta cara pelanggan menghubungimu."
 
 ## Pemeriksaan tambahan SEO
 
 Setelah pemeriksaan `bahasa-inti`:
 
-1. Kalimat pertama menjawab kueri? (Uji: layakkah jadi featured snippet?)
-2. Ada minimal satu hal yang tak dimiliki artikel pesaing (data, contoh lokal, pengalaman, angka)?
-3. Title 50–60 karakter, meta 120–158, kata kunci di depan title?
+1. Apakah pembaca segera menemukan jawaban atau syarat untuk mendapatkannya?
+2. Apa yang bisa dilakukan pembaca setelah membaca?
+3. Judul dan deskripsi akurat, ringkas, serta memenuhi batas yang diminta penerbit?
 4. Heading berurut logis, tak lompat level, tak dijejali kata kunci, satu gaya kapital?
 5. Tak ada paragraf yang bisa dihapus tanpa kehilangan informasi?
-6. Semua klaim berangka bersumber + bertahun?
-7. Kalau kuerinya transaksional: ini halaman layanan, bukan artikel?
+6. Apakah klaim, terutama angka, tanggal, peraturan, dan pengalaman pribadi, punya dasar yang boleh dipakai?
+7. Apakah format sesuai maksud pencarian dan pesanan pengguna?
 
 ## Referensi
 

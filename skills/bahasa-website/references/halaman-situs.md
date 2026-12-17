@@ -1,6 +1,6 @@
 # Halaman Situs: Landing, Produk, Tentang Kami, FAQ, 404
 
-Aturan `bahasa-inti` + `bahasa-website` berlaku penuh. Berkas ini merinci anatomi per halaman. Semua contoh bisa diganti sapaannya (*kamu* atau *Anda*) mengikuti glosarium produk.
+Pilih bagian yang didukung bahan. Angka, fitur, mitra, jaminan, dan testimoni di contoh hanya ilustrasi; jangan menyalinnya ke naskah klien. Ikuti sapaan dan glosarium produk.
 
 ## Halaman landing / beranda
 
@@ -10,7 +10,7 @@ Anatomi dari atas:
 2. **Subheadline**: mekanisme atau untuk siapa: "Untuk freelancer dan agensi kecil; terhubung ke rekening BCA, Mandiri, dan e-wallet."
 3. **CTA primer**: satu, label hasil ("Coba gratis 14 hari"), diulang di tengah dan bawah dengan label sama. CTA sekunder maksimal satu ("Lihat demo 2 menit").
 4. **Bukti sosial dekat klaim**: logo klien, angka nyata ("12.400 invoice terkirim bulan lalu"), testimoni bernama dengan foto/jabatan. "Dipercaya ribuan pelanggan" tanpa angka itu slop.
-5. **Blok manfaat**: 3–4 blok, tiap blok berisi sub-judul manfaat + 1–2 kalimat mekanisme + bukti/ilustrasi. Jangan 9 blok fitur setara; pilih yang menjual.
+5. **Blok manfaat**: subjudul manfaat, penjelasan cara kerja, dan bukti bila ada. Jumlahnya mengikuti isi, bukan kuota.
 6. **Keberatan umum**: jawab langsung (harga, keamanan data, migrasi): "Data pindah dari Excel? Impor 1 klik."
 7. **CTA penutup**: ulang headline dalam bentuk ajakan + CTA yang sama.
 
@@ -27,9 +27,9 @@ Larangan khusus: "Selamat datang di website kami" (pembuka tanpa informasi), "Ka
 ## Halaman harga (pricing)
 
 - Nama paket deskriptif ("Untuk tim kecil") lebih berguna daripada nama keren ("Titanium").
-- Baris pembeda antar-paket ditonjolkan; fitur yang semua paket punya cukup ditulis sekali.
+- Tonjolkan pembeda antarpaket; fitur yang semua paket punya cukup ditulis sekali.
 - Sebut satuan dengan jujur: "per pengguna per bulan, ditagih tahunan".
-- Jawab "bisa berhenti kapan saja?" langsung di halaman.
+- Jelaskan perpanjangan, pembatalan, masa uji coba, dan pengembalian dana jika ketentuannya tersedia. Jangan mengubah *ditagih tahunan* menjadi kesan bahwa pengguna dapat membayar per bulan.
 
 ## Tentang kami
 
@@ -53,11 +53,11 @@ Cerita spesifik yang bisa diverifikasi:
 
 - Akui apa yang terjadi tanpa drama: "Halaman ini nggak ketemu. Mungkin sudah pindah, atau tautannya salah ketik."
 - Beri jalan: [Ke beranda] + kolom cari + 2–3 tautan terpopuler.
-- Maintenance: sebut perkiraan selesai dan ke mana bertanya.
+- Pemeliharaan: sebut perkiraan selesai dan kontak hanya jika diketahui. Jangan menjanjikan waktu pulih.
 - Humor boleh sebatas persona; jalan keluar tetap wajib.
 
 ## Meta halaman (ringkas; detail SEO di skill bahasa-seo)
 
-- Title tag: nama halaman + merek, maksimal ±60 karakter, mengikuti gaya kapital situs: "Harga & Paket | NamaProduk".
-- Meta description: manfaat + ajakan, ±120–158 karakter, bahasa aktif.
+- Title tag: nama halaman + merek, ringkas dan mengikuti gaya kapital situs: "Harga & Paket | NamaProduk".
+- Meta description: ringkas isi halaman tanpa menjanjikan hal yang tidak dibahas. Sasaran panjang redaksi bukan batas resmi mesin pencari. Untuk optimasi lebih lanjut, gunakan `bahasa-seo` bila tersedia.
 - Jangan menumpuk kata kunci di title/meta halaman produk; itu urusan relevansi, bukan repetisi.

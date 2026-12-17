@@ -1,45 +1,45 @@
 ---
 name: bahasa-marketing
-description: "Menulis materi pemasaran berbahasa Indonesia yang menjual tanpa terdengar seperti mesin: caption media sosial (Instagram, TikTok, X/Twitter, LinkedIn, Facebook), naskah iklan, email marketing, tagline, naskah promo, brand voice. WAJIB dipakai saat pengguna meminta 'buat caption', 'konten sosmed', 'copywriting', 'iklan', 'promosi', 'email blast', 'script konten', 'kalender konten', atau materi jualan/kampanye apa pun dalam bahasa Indonesia, meski kata 'marketing' tidak disebut. (Indonesian marketing & social media copywriting.)"
+description: "Gunakan untuk menulis atau menyunting materi pemasaran berbahasa Indonesia: caption Instagram, TikTok, X, LinkedIn, Facebook, skrip video sosial, iklan, tagline, promosi, email penawaran, brand voice, dan kalender konten. Termasuk 'buat caption', 'jualan halus', atau 'rapikan copy iklan'."
 ---
 
 # Bahasa Marketing
 
-Skill ini menumpuk di atas `bahasa-inti`: seluruh larangan dan pemeriksaan di sana tetap berlaku penuh, termasuk pemeriksa otomatis `../bahasa-inti/scripts/periksa.py`. Untuk materi di atas ±150 kata (email, landing copy, naskah iklan panjang), baca [frasa-terlarang.md](../bahasa-inti/references/frasa-terlarang.md) bagian 4 sebelum menulis; frasa pemasaran kosong ("solusi terbaik untuk kebutuhan Anda", "bawa bisnis ke level berikutnya") ada di sana dan terlarang di sini. Untuk caption pendek, larangan di halaman ini dan pemeriksa otomatis cukup.
+Baca [bahasa-inti](../bahasa-inti/SKILL.md) untuk mode, batas bahan, dan pemeriksaan akhir. Untuk audit gaya atau materi panjang, lihat [frasa pemasaran kosong](../bahasa-inti/references/frasa-terlarang.md) bagian 4.
 
 Prinsip dasarnya: **copy yang menjual itu spesifik dan jujur.** Detail harus berasal dari brief, materi produk, atau sumber yang bisa diperiksa. Jangan mengarang angka, tenggat, testimoni, atau adegan seolah-olah itu kejadian nyata. Kalau belum ada bukti, minta datanya atau tulis tanpa klaim tersebut. Spesifik bisa berarti menyebut situasi pembaca, langkah yang bisa dilakukan, atau detail produk yang memang diketahui; angka bukan syarat.
 
 ## Lima keputusan sebelum menulis
 
-1. **Produk & bukti**: apa yang dijual, dan fakta konkret apa yang dimiliki (harga, angka, tenggat, testimoni bernama)? Tanpa satu pun bukti, minta dulu ke pengguna; jangan mengarang.
+1. **Produk dan bukti**: pisahkan fakta produk, syarat, dan hasil yang belum terbukti. Pertahankan pembatas seperti *mulai*, *hingga*, *khusus*, dan *selama persediaan masih ada* bila diberikan.
 2. **Audiens**: siapa, di platform apa, sedang menggulir dalam suasana apa.
 3. **Sapaan**: satu saja, dari tabel di bawah.
-4. **Tujuan & satu CTA**: satu materi satu tindakan. Dua CTA berarti pembaca memilih tidak keduanya. Kalau brief tidak menyebut tindakan atau kanalnya, pilih yang paling wajar dan catat sebagai asumsi.
+4. **Tujuan dan ajakan bertindak (CTA)**: untuk penawaran, utamakan satu tindakan. Pengumuman, slogan, dan cerita boleh tanpa ajakan. Gunakan kanal yang disebut; "pesan lewat WhatsApp" tidak berarti nomornya ada di bio. Jangan mengarang lokasi tautan, tombol, atau menu.
 5. **Brand voice**: kalau merek punya panduan, ikuti; kalau tidak, turunkan dari audiens + sektor (tabel register).
 
 ## Sapaan dan register
 
 | Sapaan | Kapan | Catatan |
 |---|---|---|
-| **Anda** (selalu kapital) | Jasa keuangan, asuransi, B2B, kesehatan, properti, email resmi, LinkedIn | Hormat dan berjarak; jangan dipakai untuk audiens remaja |
-| **kamu** | E-commerce, D2C, aplikasi konsumen, audiens <35, Instagram/TikTok | Hangat dan dekat; huruf kecil |
-| **lo/gue** | Hanya bila persona merek memang begitu dan audiensnya urban Jabodetabek | Berisiko mengeksklusi pembaca luar Jakarta |
-| **kita** | Membangun rasa "sama-sama" | *kita* mengikutsertakan pembaca; *kami* berarti merek saja. Jangan tertukar |
+| **Anda** | Audiens yang mengharapkan jarak profesional | Selalu kapital; misalnya penawaran antarbisnis |
+| **kamu** | Merek yang berbicara akrab kepada pembaca | Pasangkan dengan *-mu* |
+| **lo/gue** | Bila sudah menjadi suara merek dan dipahami pembaca | Jangan meniru dialek hanya karena platformnya santai |
+| Tanpa sapaan | Ruang sempit atau pembaca beragam | "Pilih ukuran" sering lebih luwes daripada "Pilih ukuran Anda" |
 
 Aturan keras: **satu materi satu sapaan.** "Tingkatkan bisnis Anda… yuk daftar, kamu bisa mulai gratis" adalah cacat yang langsung terlihat. Sapaan komunitas ("Sobat X", "Teman Y") hanya bila memang milik merek itu; jangan menciptakan "Sobat" generik untuk merek yang tidak memakainya.
 
-Gradien formalitas antarplatform (paling santai ke paling formal): **TikTok < Instagram ≈ X ≈ Facebook < email < LinkedIn.** Rincian per platform: [references/media-sosial.md](references/media-sosial.md).
+Gunakan *kami* untuk pihak merek dan *kita* bila pembaca ikut terlibat. Panduan merek dan contoh nyata lebih kuat daripada dugaan berdasarkan usia atau platform. Rincian: [references/media-sosial.md](references/media-sosial.md).
 
 ## Aturan emas
 
-1. **Manfaat dulu, fitur belakangan.** Fitur adalah apa yang produk punya; manfaat adalah apa yang berubah bagi pembeli. "RAM 8 GB" menjadi "buka 20 tab tanpa macet".
-2. **Superlatif tanpa bukti melanggar Etika Pariwara Indonesia (butir 1.2.2).** *Terbaik, termurah, no. 1, paling…* hanya boleh dengan bukti yang bisa dipertanggungjawabkan dan disebutkan ("terlaris kategori skincare di Tokopedia, Juni 2026"). Bukti menurut EPI berarti survei atau riset lembaga independen yang kredibel; tangkapan layar penjualan toko sendiri tidak cukup. Garnier pernah kena kasus persis karena "No 1 Micellar Water di Indonesia" tanpa sumber. Tanpa data: ganti klaim spesifik yang benar.
+1. **Hubungkan fitur dengan manfaat yang dapat dijelaskan.** "PDF dengan teks yang bisa dicari" menjadi "Cari nama pelanggan di PDF dengan mengetik namanya." Jangan mengubah "RAM 8 GB" menjadi "buka 20 tab tanpa macet" tanpa pengujian.
+2. **Terapkan Etika Pariwara Indonesia (EPI) untuk iklan.** Klaim superlatif seperti *terlaris* atau *nomor satu* memerlukan bukti dari survei atau riset lembaga independen yang kredibel (III.A.1.2.2). Nyatakan kategori, periode, dan sumber yang sesuai. Tanpa bukti, tulis fakta produk saja. Lihat [aturan klaim](references/copywriting.md) untuk *gratis*, *halal*, dan *100%*.
 3. **Pakai angka hanya jika ada dasarnya.** Angka mengalahkan kata sifat hanya ketika angka itu benar, relevan, dan jelas mengukur apa. Jangan membuat angka tampak janggal demi menarik perhatian.
-4. **Hook di baris pertama.** Di feed, hanya 1–2 baris pertama yang terbaca sebelum "…more". Mulai dari masalah yang benar-benar dialami audiens, detail berguna, atau klaim yang bisa dibuktikan. Hook tidak harus berupa slogan, permainan kontras, atau kalimat pendek berpasangan.
+4. **Pembuka di baris pertama.** Tampilan awal berbeda-beda. Mulai dari masalah pembaca, detail berguna, atau klaim yang bisa dibuktikan. Tidak perlu selalu membuka dengan pertanyaan.
 5. **Tulis seperti bicara.** Uji baca nyaring lebih penting di marketing daripada di mana pun: kalau tidak akan kamu ucapkan ke teman, jangan tulis.
 6. **Urgensi hanya yang nyata.** Tenggat dan stok boleh disebut kalau benar. "Buruan sebelum kehabisan!" tanpa dasar adalah slop sekaligus bohong.
-7. **Haram jembatan solusi klise (*robot bridges*).** Menghubungkan masalah ke produk dengan kalimat bot seperti *"Kini hadir [Produk] untuk menjawab kebutuhan Anda"*, *"Hadir sebagai solusi praktis"*, atau *"Kini kamu tak perlu pusing/khawatir lagi"* merusak keterbacaan copy. Langsung sambungkan ke aksi produk atau perubahan kondisi nyata.
-8. **Jangkar adegan nyata, bukan pengandaian kosong.** Jangan membuka atau mengisi materi dengan *"Bayangkan jika Anda bisa..."* tanpa detail indrawi atau situasi konkret. Pembaca Indonesia lebih terhubung dengan skenario nyata sehari-hari daripada angan-angan abstrak terjemahan bot.
+7. **Tunjukkan cara kerjanya.** Ganti "hadir sebagai solusi praktis" dengan tindakan produk. Jangan mengatasnamakan pelanggan atau mengubah ilustrasi menjadi testimoni.
+8. **Bila diminta beberapa versi**, variasikan sudut, bukan fakta. Versi harga boleh membuka dengan tarif, versi manfaat dengan cara kerja. Tenggat, syarat, dan cakupan tetap sama di semua versi.
 
 ## Larangan tambahan (di atas larangan inti)
 
@@ -55,10 +55,10 @@ Gradien formalitas antarplatform (paling santai ke paling formal): **TikTok < In
 | "Pilihan cerdas / investasi terbaik untuk masa depan Anda" | Label diri kosong; biarkan pembeli menyimpulkan dari bukti/angka |
 | "Halo Sobat …!" (generik) | Sapaan komunitas hanya milik merek yang memakainya |
 | Emoji bertubi (🚀✨🔥💯) atau emoji sebagai bullet | Maksimal 2–3 per caption, hanya bila menambah nada; tanpa emoji pun sah, termasuk untuk nada santai |
-| Hashtag dump (>5, atau hashtag generik #fyp #viral) | Instagram dan TikTok kini membatasi 5 hashtag per unggahan; pakai 3–5 yang spesifik (media-sosial.md) |
+| Tumpukan tagar dan tagar generik seperti #fyp #viral | Untuk Instagram dan TikTok, patokan paket maksimal lima per unggahan. Pakai hanya yang spesifik; boleh tanpa tagar. |
 | "Kepoin", "gercep", "auto-glowing" dipaksakan | Slang hanya bila memang bahasa audiens & persona merek |
 | Kata "GRATIS!!!" bertanda seru ganda | Satu tanda seru pun sudah keras; biarkan penawarannya yang berteriak |
-| "Gratis" padahal pembeli masih membayar biaya lain | EPI melarangnya; sebut syaratnya ("gratis ongkir untuk belanja di atas Rp100 ribu"). Kalau brief tidak menyebut syarat, tulis sesuai brief dan tanyakan syaratnya di catatan; jangan mengarang syarat |
+| "Gratis" padahal konsumen wajib membayar biaya lain | Tulis biaya dan syarat sebenarnya. Jika bertentangan atau belum jelas apa yang dibebaskan, jangan menjanjikan gratis. |
 | Janji hasil pasti ("dijamin putih dalam 7 hari") | Klaim hasil butuh bukti; untuk kosmetik/kesehatan ada aturan iklan. Tulis hasil yang terdokumentasi |
 
 ## Campur kode (bahasa Jaksel)
@@ -67,7 +67,7 @@ Ukuran tunggalnya kejelasan, bukan gengsi. Ivan Lanin: campur kode diterima di l
 
 | Situasi | Putusan |
 |---|---|
-| Istilah niaga digital ternaturalisasi: *checkout, cashback, free trial, DM, e-wallet, pre-order, scan QRIS* | Pakai; memaksakan padanan malah mengganggu |
+| Istilah yang dikenal pembaca: *checkout, cashback, DM, pre-order* | Pakai bila sesuai gaya merek atau label produk; jelaskan bila berpotensi disalahartikan |
 | Ada padanan Indonesia yang wajar (*wishlist* jadi "produk idaman"; *download* jadi unduh) | Pakai padanannya |
 | Audiens muda urban, kanal santai, persona merek memang campur | Campuran ringan boleh, konsisten |
 | LinkedIn, email resmi, sektor finansial, audiens nasional luas | Jangan campur kode |
@@ -77,38 +77,38 @@ Ukuran tunggalnya kejelasan, bukan gengsi. Ivan Lanin: campur kode diterima di l
 
 Angka, harga, hasil, dan detail produk dalam contoh berikut hanya ilustrasi pola. Jangan salin sebagai fakta untuk merek atau produk lain tanpa memeriksa brief atau sumbernya.
 
-**Caption Instagram (jasa pembuatan situs):**
+**Caption Instagram.** Bahan: jasa pembuatan situs toko, tayang dalam 14 hari, mulai Rp2 juta, termasuk domain setahun. Kanal: tautan di bio.
 
 > ❌ "🚀 Di era digital yang serba cepat ini, kehadiran online sangatlah penting bagi bisnis Anda! Yuk, tingkatkan brand awareness kamu ke level berikutnya bersama kami! 💯 Jangan sampai ketinggalan! #bisnis #digital #sukses #marketing #umkm #website #indonesia"
 
 Cacatnya: pembuka klise zaman, campur Anda dan kamu, "level berikutnya", urgensi kosong, emoji dan hashtag dump, nol fakta.
 
-> ✅ "Toko sebelah muncul di halaman satu Google. Tokomu belum? Kami bangun situsmu sampai tayang dalam 14 hari, mulai Rp2 juta, sudah termasuk domain setahun. Cek paketnya lewat tautan di bio. #jasawebsite #umkmnaikkelas #websitemurah"
+> ✅ "Situs tokomu bisa tayang dalam 14 hari. Biayanya mulai Rp2 juta, termasuk domain setahun. Cek paketnya lewat tautan di bio. #jasawebsite #tokodaring"
 
-**Iklan produk:**
+**Iklan produk.** Bahan: blender 1.200 watt, garansi motor 5 tahun, harga promo Rp399.000 sampai Minggu. Tidak ada hasil uji kecepatan.
 
 > ❌ "Produk kami adalah inovasi terbaru yang memanfaatkan teknologi terkini untuk memastikan performa terbaik yang pernah kamu alami."
 
-> ✅ "Blender 1.200 watt. Es batu jadi halus 40 detik, garansi motor 5 tahun. Rp399 ribu sampai Minggu."
+> ✅ "Sampai Minggu, harga blender 1.200 watt ini Rp399.000. Garansi motornya 5 tahun."
 
 ## Pemeriksaan tambahan marketing
 
 Setelah pemeriksaan wajib `bahasa-inti`:
 
-1. Ada berapa CTA? Harus satu.
+1. Jika perlu ajakan, apakah tindakan dan kanalnya sesuai brief?
 2. Sapaan tercampur? Perbaiki.
 3. Setiap klaim unggul punya bukti yang disebutkan? Superlatif tanpa data harus ditulis ulang.
-4. Apakah angka, bukti, dan adegan yang terdengar faktual benar-benar ada di brief atau sumber? Hapus atau tandai asumsi yang belum diverifikasi.
+4. Apakah angka, bukti, dan adegan yang terdengar faktual benar-benar ada di brief atau sumber? Hapus detail yang tidak punya dasar.
 5. Adakah jembatan solusi klise bot ("Kini hadir...", "Menjawab kebutuhan...", "Tak perlu pusing lagi")? Tulis ulang secara langsung.
 6. Adakah pengandaian mengawang-awang ("Bayangkan jika Anda...") tanpa situasi konkret?
 7. Baca baris pertama nyaring. Apakah terdengar seperti orang sungguhan menyampaikan hal yang relevan, atau seperti slogan yang dirakit agar terdengar tajam? Pastikan isi memenuhi janji hook.
 8. Apakah CTA cocok dengan manfaat isi? Minta orang menyimpan unggahan hanya jika isinya berguna sebagai rujukan nanti; selain itu pilih tindakan yang relevan atau hilangkan CTA.
-9. Hashtag ≤5 (batas platform) dan spesifik; emoji ≤3 dan bermakna? Caption bebas markdown (`**`, `#`, `-`), karena media sosial tidak merendernya?
+9. Tagar per unggahan dan emoji secukupnya? Hindari penanda Markdown yang akan tampil mentah; `#` pada tagar bukan penanda judul.
 10. Bisakah kompetitor menempel logo mereka di copy ini tanpa terasa aneh? Kalau ya, belum cukup spesifik.
 
 ## Referensi
 
 | Berkas | Isi | Baca ketika |
 |---|---|---|
-| [references/media-sosial.md](references/media-sosial.md) | Konvensi per platform: hook, panjang, hashtag, nada; perbandingan hook AI vs manusia | Menulis caption/konten IG, TikTok, X, LinkedIn, Facebook |
+| [references/media-sosial.md](references/media-sosial.md) | Pembuka, panjang, tagar, nada, dan variasi sudut | Menulis caption/konten IG, TikTok, X, LinkedIn, Facebook |
 | [references/copywriting.md](references/copywriting.md) | Kerangka AIDA/PAS/BAB/HSO/FAB, jembatan anti-bot, bank CTA, aturan EPI, email, 15 kesalahan | Menulis iklan, email, landing copy promosi, naskah penjualan |

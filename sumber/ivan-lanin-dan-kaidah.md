@@ -34,6 +34,15 @@ Dipakai untuk: kerangka "benar vs baik" dan lima ragam (bahasa-inti), lima syara
 
 Catatan: daftar di kata-baku.md dikompilasi dari sumber [S] di atas; tiap lema yang diragukan harus dicek ulang ke KBBI.
 
+Pemeriksaan 17 Desember 2026 [P]:
+
+- [Bahasa Hidup, KBBI Merekam](https://badanbahasa.kemendikdasmen.go.id/berita-detail/4768/bahasa-hidup-kbbi-merekam) membedakan pencatatan kosakata dari pembakuan; periksa makna, label *cak*, dan rujuk silang.
+- [Balai Bahasa Aceh: Afiks Meng- dan Peng-](https://bbaceh.kemendikdasmen.go.id/2021/11/08/seri-penyuluhan-1-afiks-meng-dan-peng/) menjelaskan peluluhan dan pengecualian pada gugus konsonan.
+- Lema turunan yang diperiksa di KBBI VI: [mengonfirmasi](https://kbbi.kemendikdasmen.go.id/entri/mengonfirmasi), [mengonsumsi](https://kbbi.kemendikdasmen.go.id/entri/mengonsumsi), [mengoordinasikan](https://kbbi.kemendikdasmen.go.id/entri/mengoordinasikan), [mengomunikasikan](https://kbbi.kemendikdasmen.go.id/entri/mengomunikasikan), [memublikasikan](https://kbbi.kemendikdasmen.go.id/entri/memublikasikan), [menerjemahkan](https://kbbi.kemendikdasmen.go.id/entri/menerjemahkan), [mempraktikkan](https://kbbi.kemendikdasmen.go.id/entri/mempraktikkan), [memproses](https://kbbi.kemendikdasmen.go.id/entri/memproses).
+- Bentuk lain: [berisiko](https://kbbi.kemendikdasmen.go.id/entri/berisiko), [merespons](https://kbbi.kemendikdasmen.go.id/entri/merespons), [mengantre](https://kbbi.kemendikdasmen.go.id/entri/mengantre), [memengaruhi](https://kbbi.kemendikdasmen.go.id/entri/memengaruhi), [mengimbau](https://kbbi.kemendikdasmen.go.id/entri/mengimbau), [keterampilan](https://kbbi.kemendikdasmen.go.id/entri/keterampilan), [menganalisis](https://kbbi.kemendikdasmen.go.id/entri/menganalisis), [mempersilakan](https://kbbi.kemendikdasmen.go.id/entri/mempersilakan), [izin](https://kbbi.kemendikdasmen.go.id/entri/izin), [teladan](https://kbbi.kemendikdasmen.go.id/entri/teladan), [Jumat](https://kbbi.kemendikdasmen.go.id/entri/jumat), [berdoa](https://kbbi.kemendikdasmen.go.id/entri/berdoa).
+
+- Tambahan untuk pemeriksa dan contoh: [berutang](https://kbbi.kemendikdasmen.go.id/entri/berutang), [beraktivitas](https://kbbi.kemendikdasmen.go.id/entri/beraktivitas), [cenderamata](https://kbbi.kemendikdasmen.go.id/entri/cenderamata) yang merujuk ke *cendera mata*, [perihal](https://kbbi.kemendikdasmen.go.id/entri/perihal), [parafrasa](https://kbbi.kemendikdasmen.go.id/entri/parafrasa), [kalke](https://kbbi.kemendikdasmen.go.id/entri/kalke), [Ramadan](https://kbbi.kemendikdasmen.go.id/entri/ramadan), dan [November](https://kbbi.kemendikdasmen.go.id/entri/november). Kaidah nama bulan tidak membenarkan perubahan nama orang atau lembaga.
+
 Dicek langsung ke KBBI VI Daring pada 21 November 2026:
 
 - https://kbbi.kemendikdasmen.go.id/entri/memperhatikan [P] · *memperhatikan* (dasar *hati*); "bentuk tidak baku: memerhatikan". Mengoreksi kata-baku.md versi lama yang menyebut dua-duanya tercatat.
@@ -42,6 +51,14 @@ Dicek langsung ke KBBI VI Daring pada 21 November 2026:
 - https://lpds.or.id/kajian/bahasa-media/kbbi-iv-yang-membuat-penasaran/ [S] · riwayat *memerhatikan* (KBBI III) menjadi *memperhatikan* (KBBI IV dan sesudahnya).
 
 ## EYD Edisi V
+
+Pemeriksaan 17 Desember 2026 [P], [Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022](https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/SK_EYD_Edisi_V_16082022.pdf) dan laman per bab:
+
+- [Angka dan bilangan](https://ejaan.kemendikdasmen.go.id/eyd/penulisan-kata/angka-dan-bilangan/), II.G.2–5: satu kata, pengecualian perincian, ukuran/nilai, dan bilangan pada awal kalimat. EYD memberi contoh *5%* dan *7 persen*; tidak mewajibkan pemisahan menurut medium.
+- [Kata depan](https://ejaan.kemendikdasmen.go.id/eyd/penulisan-kata/kata-depan/), [partikel](https://ejaan.kemendikdasmen.go.id/eyd/penulisan-kata/partikel/), [kata ganti](https://ejaan.kemendikdasmen.go.id/eyd/penulisan-kata/kata-ganti/), [singkatan](https://ejaan.kemendikdasmen.go.id/eyd/penulisan-kata/singkatan-dan-akronim/): *ke luar* vs *keluar*, *sekali pun* vs *sekalipun*, *kau-* vs *kau*, penulisan gelar dan nama badan.
+- [Titik](https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-titik/), [titik dua](https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-titik-dua/), [koma](https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-koma/): pisahkan jam dan menit dengan titik atau titik dua, bedakan jumlah dari nomor, serta apit keterangan tambahan dengan koma.
+- [Huruf miring](https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-huruf/huruf-miring/): nama diri dan merek asing tidak dimiringkan.
+- [Balai Bahasa Kalimantan Selatan, kajian bahasa media massa](https://balaibahasakalsel.kemendikdasmen.go.id/2020/09/25/penggunaan-bahasa-indonesia-di-media-massa/) [P] · contoh koreksi *Rp. 1.500.000,-* menjadi *Rp1.500.000,00*. Kajian mengacu pada PUEBI; bentuk perbaikannya sesuai dengan contoh uang dalam EYD V II.G.3.
 
 - https://ejaan.kemendikdasmen.go.id [P] · rujukan resmi utama (alamat lama ejaan.kemdikbud.go.id tidak aktif). Dibaca langsung pada 21 November 2026:
   - https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-huruf/huruf-kapital/ · butir 21: kapital di tiap kata judul buku, karangan, artikel, makalah, dan nama media massa, kecuali kata tugas yang tidak di awal
@@ -61,6 +78,9 @@ Dicek langsung ke KBBI VI Daring pada 21 November 2026:
 - https://ahmadbinhanbal.com/cara-penulisan-kata-maha-untuk-nama-dan-sifat-tuhan-pada-eyd-edisi-v/ [S]
 
 ## Kesalahan struktur kalimat
+
+- [Penggunaan Di Mana dan Yang Mana dalam Kalimat Bahasa Indonesia](https://balaibahasaprovinsimaluku.kemendikdasmen.go.id/2018/07/penggunaan-di-mana-dan-yang-mana-dalam-kalimat-bahasa-indonesia/) [P] · Balai Bahasa Provinsi Maluku: pertanyaan, pilihan, dan tempat berbeda dari perangkai yang meniru *which* atau *where*. Dasar untuk tidak menganggap setiap kemunculan sebagai kesalahan.
+- [Menginterpretasi untuk Menerjemahkan](https://repositori.kemendikdasmen.go.id/3135/1/Menginterprestasi%20Untuk%20Menterjemahkan.pdf) [A] · pembahasan satuan makna dalam konteks. Prosedur menjaga variabel, format, dan batas angka dalam panduan penerjemahan adalah praktik penyuntingan paket.
 
 - https://ivanlanin.wordpress.com/2011/06/01/hukum-d-m/ [P] · hukum D-M (Sutan Takdir Alisjahbana) + empat pengecualian
 - https://mojok.co/komen/versus/hukum-d-m-bahasa-indonesia/ [S]

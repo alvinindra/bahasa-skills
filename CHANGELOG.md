@@ -4,6 +4,27 @@ All notable changes to bahasa-skills are documented here. This project follows [
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-17
+
+### Added
+
+- Panduan penerjemahan dan lokalisasi, komunikasi kerja, serta peringkasan. Contoh mencakup negasi, tenggat, variabel aplikasi, notulen, dan pengumuman.
+- [Delapan contoh GPT-6.3 Astra](CONTOH-ASTRA.md) berisi permintaan, hasil, dan catatan penyuntingan. Contoh ini terpisah dari [arsip percobaan](CONTOH.md) dan [studi v1.4.0](penelitian/laporan.md).
+- Pemeriksaan awalan *di-*, partikel *pun* dan *per*, penulisan rupiah, bentuk berimbuhan, serta campuran *Anda* dan *-mu*.
+- Uji rujukan lokal untuk klon lengkap dan instalasi per kategori bersama Inti. Deskripsi katalog dan ikon plugin memakai identitas paket yang sudah ada.
+
+### Changed
+
+- Pemandu memilih kategori dari bentuk hasil. Kelima skill membedakan informasi dalam bahan, hasil hitung, dan klaim yang belum didukung. Permintaan menyunting bahasa tidak memberi izin mengubah fakta.
+- Panduan kategori membahas bukti klaim iklan, status transaksi yang belum pasti, aksesibilitas, batas data pencarian, dan hubungan antara rancangan penelitian dan simpulan.
+- `--ketat` tidak lagi menggagalkan pemeriksaan hanya karena temuan kontekstual seperti dugaan penghubung *yang mana*, atribusi yang perlu dicek, atau tagar berlebih. Temuan pada petikan ganda sebaris dan ragam `beku` menjadi TINJAU.
+
+### Fixed
+
+- Ringkasan EYD V membedakan bilangan satu kata dari ukuran dan nilai, serta mengakui titik dan titik dua sebagai pemisah waktu. Daftar kata baku diperbarui berdasarkan lema terpilih di KBBI VI.
+- Pemeriksa membedakan pertanyaan pilihan dan pemakaian harfiah dari pola klise. Lokasi temuan tetap mengacu pada naskah asli setelah kode dan tautan disamarkan.
+- `--seo` menghitung teks judul yang terlihat. Judul, label, dan daftar tidak dihitung sebagai kalimat prosa. Masukan yang tidak terbaca atau bukan UTF-8 menghasilkan pesan kesalahan dan kode keluar `2`.
+
 ### Security
 
 - Menghapus empat tautan rujukan di `sumber/` yang ditandai pemindai keamanan (redcomm.co.id, badoystudio.com, mkwk.unindra.ac.id); klaimnya tetap didukung sumber lain di daftar yang sama.
