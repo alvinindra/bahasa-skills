@@ -4,6 +4,12 @@ All notable changes to bahasa-skills are documented here. This project follows [
 
 ## [Unreleased]
 
+## [1.5.3] - 2026-12-17
+
+### Fixed
+
+- Saat tab di bagian Isi paket berganti, permintaan dan contoh hasil langsung tampil bersamaan. Hanya satu panel yang ditampilkan, dan tombol navigasi tetap di tempat.
+
 ## [1.5.2] - 2026-12-17
 
 ### Changed

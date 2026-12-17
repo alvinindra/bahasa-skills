@@ -71,18 +71,20 @@ function switcher(group, counter) {
   let current = -1;
 
   function select(index) {
+    if (counter && current >= 0 && folio.clientWidth !== measuredWidth) sizeFolio();
     const previous = current;
     current = (index + buttons.length) % buttons.length;
     if (current === previous) return;
     const animate = previous >= 0 && motion.matches;
     const from = animate && indicator.isConnected && indicator.getBoundingClientRect();
-    const paper = animate && counter && getComputedStyle(panels[previous]).backgroundColor;
     buttons.forEach((button, i) => {
       const active = i === current;
       button.setAttribute("aria-pressed", String(active));
       panels[i].hidden = !active;
     });
     if (counter) {
+      // Only the shared paper changes color. Neither column waits for an animation.
+      panels[current].parentElement.style.backgroundColor = getComputedStyle(buttons[current]).backgroundColor;
       counter.textContent = `${current + 1} / ${buttons.length}`;
       counter.setAttribute("aria-label", `${buttons[current].textContent}, ${current + 1} dari ${buttons.length}`);
     } else {
@@ -95,17 +97,14 @@ function switcher(group, counter) {
     }
     if (animate) {
       const panel = panels[current];
-      if (counter) {
-        play(panel, [{ backgroundColor: paper }, { backgroundColor: getComputedStyle(panel).backgroundColor }]);
-      }
       const direction = Math.sign(index - previous);
       const offset = group.classList.contains("platforms")
         ? `translateY(${direction * 10}px)`
         : `translateX(${direction * 16}px)`;
-      for (const [i, child] of [...panel.children].entries()) {
+      const targets = counter ? [counter] : [...panel.children];
+      for (const [i, child] of targets.entries()) {
         play(child, [{ transform: offset, opacity: .25 }, { transform: "none", opacity: 1 }], 240 + 50 * i);
       }
-      if (counter) play(counter, [{ transform: offset, opacity: .25 }, { transform: "none", opacity: 1 }]);
     }
     feedback.textContent = "";
   }
@@ -123,7 +122,21 @@ function switcher(group, counter) {
   return step => select(current + step);
 }
 
+// Measure all sheets together only when sizing. During navigation, hidden
+// sheets stay out of the render tree and the pager keeps its position.
+const folio = document.querySelector(".folio");
+let measuredWidth;
+function sizeFolio() {
+  measuredWidth = folio.clientWidth;
+  folio.classList.add("measuring");
+  folio.style.minHeight = "";
+  folio.style.minHeight = folio.offsetHeight + "px";
+  folio.classList.remove("measuring");
+}
 const move = switcher(document.querySelector(".folders"), document.querySelector(".number"));
+sizeFolio();
+document.fonts.ready.then(sizeFolio);
+window.addEventListener("resize", sizeFolio);
 if ("IntersectionObserver" in window) {
   const proof = new IntersectionObserver(entries => {
     for (const entry of entries) {
