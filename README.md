@@ -8,8 +8,6 @@ Paket untuk menulis, menyunting, meringkas, menerjemahkan, dan memeriksa naskah 
 
 Repo: https://github.com/alvinindra/bahasa-skills
 
-[Situs interaktif](pratinjau/README.md) berisi contoh untuk lima jenis tulisan dan perintah pemasangan untuk tiap agen.
-
 ## Coba dengan satu permintaan
 
 > Benerin ejaannya aja, jangan ubah nada chat ini: "Kamu pilih yang mana? Aku bisa bantu mengkonfirmasi jadwalnya. Kapanpun kamu siap, kabari aku disini, ya."
