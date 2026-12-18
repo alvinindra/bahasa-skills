@@ -33,7 +33,7 @@ button, nav a, .primary { white-space: nowrap; }
 a { text-decoration: none; }
 a:hover, button:hover { color: var(--color-accent); }
 :focus-visible { outline: 3px solid var(--color-focus); outline-offset: 4px; }
-h1, h2, h3 { font-weight: 460; line-height: 1.02; letter-spacing: var(--tracking-display); }
+h2, h3 { font-weight: 460; line-height: 1.02; letter-spacing: var(--tracking-display); }
 h2 { font-size: var(--text-section); }
 h3 { font-size: var(--text-title); }
 .symbols { position: absolute; width: 0; height: 0; }
@@ -90,7 +90,12 @@ header {
   min-height: clamp(560px, calc(100svh - 236px), 780px);
   padding-block: var(--space-3xl) var(--space-2xl);
 }
-h1 { font-size: var(--text-display); font-weight: 450; line-height: .99; font-variation-settings: "opsz" 58; }
+.headline {
+  font: 450 var(--text-display)/.99 var(--font-display);
+  font-variation-settings: "opsz" 58;
+  letter-spacing: var(--tracking-display);
+  text-wrap: balance;
+}
 .line { display: block; }
 .rest { display: inline-block; }
 .marked { position: relative; display: inline-block; }
@@ -104,7 +109,7 @@ h1 { font-size: var(--text-display); font-weight: 450; line-height: .99; font-va
   stroke-linejoin: round;
   stroke-dasharray: 1;
 }
-h1 .ink { top: 103%; height: 26%; width: 101%; left: 1%; }
+.headline .ink { top: 103%; height: 26%; width: 101%; left: 1%; }
 .close .marked { margin-left: .09em; }
 .close .ink { top: -.4em; height: 1.52em; width: 127%; left: -10%; }
 .close .line + .line { margin-top: .15em; }
@@ -183,10 +188,10 @@ h1 .ink { top: 103%; height: 26%; width: 101%; left: 1%; }
 .edit[aria-pressed="true"] .switch { background: var(--color-accent); }
 .edit[aria-pressed="true"] .switch::before { transform: translateX(16px); }
 .pitch { margin-top: var(--space-2xl); }
-.pitch p {
-  font-size: var(--text-lead);
+.pitch h1 {
+  font: 400 var(--text-lead)/1.42 var(--font-body);
+  text-wrap: pretty;
   max-width: 22em;
-  line-height: 1.42;
   letter-spacing: -.023em;
   margin-bottom: var(--space-lg);
 }
@@ -471,7 +476,7 @@ html:not(.js) .sheet { margin-bottom: var(--space-md); }
   .annotation { margin-top: var(--space-lg); font-size: .875rem; }
   .annotation p { max-width: 28ch; line-height: 1.35; }
   .pitch { margin-top: var(--space-unit); width: 56%; }
-  .pitch p { font-size: var(--text-md); margin-bottom: var(--space-md); }
+  .pitch h1 { font-size: var(--text-md); margin-bottom: var(--space-md); }
   .intro .cup { width: min(46%, 232px); top: auto; bottom: var(--space-sm); left: auto; right: 0; transform: none; }
   .primary { padding-inline: var(--space-sm); gap: var(--space-2xs); font-size: var(--text-sm); min-height: 48px; }
   .primary .icon { width: 16px; }
@@ -517,7 +522,7 @@ html:not(.js) .sheet { margin-bottom: var(--space-md); }
 }
 @media (min-width: 32rem) and (max-width: 47rem) {
   .pitch { width: 54%; }
-  .pitch p { font-size: 1.125rem; }
+  .pitch h1 { font-size: 1.125rem; }
   .intro .cup { width: min(40%, 224px); bottom: 0; right: 1%; }
 }
 @media (max-width: 23rem) {
