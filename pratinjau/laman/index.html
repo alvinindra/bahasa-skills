@@ -4,14 +4,54 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5ef">
-  <meta name="description" content="Lima skill untuk agen AI yang menulis dan menyunting dalam bahasa Indonesia. Coba contoh suntingannya, lalu pilih cara pasang untuk agenmu.">
-  <title>bahasa-skills | Bahasa Indonesia untuk agen AI</title>
+  <title>bahasa-skills | Skill bahasa Indonesia untuk agen AI</title>
+  <meta name="description" content="Paket skill untuk Claude Code, Antigravity, Codex, dan OpenCode agar bisa menulis dalam bahasa Indonesia yang bermutu dan bebas AI slop.">
+  <link rel="canonical" href="https://alvinindra.github.io/bahasa-skills/">
+  <meta name="robots" content="max-image-preview:large">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="bahasa-skills">
+  <meta property="og:url" content="https://alvinindra.github.io/bahasa-skills/">
+  <meta property="og:title" content="bahasa-skills | Skill bahasa Indonesia untuk agen AI">
+  <meta property="og:description" content="Paket skill untuk Claude Code, Antigravity, Codex, dan OpenCode agar bisa menulis dalam bahasa Indonesia yang bermutu dan bebas AI slop.">
+  <meta property="og:image" content="https://alvinindra.github.io/bahasa-skills/images/bahasa-skills.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cangkir kopi biru di samping tulisan “Bahasa Indonesia untuk agen AI” dan logo Claude Code, Antigravity, Codex, serta OpenCode.">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="bahasa-skills | Skill bahasa Indonesia untuk agen AI">
+  <meta name="twitter:description" content="Paket skill untuk Claude Code, Antigravity, Codex, dan OpenCode agar bisa menulis dalam bahasa Indonesia yang bermutu dan bebas AI slop.">
+  <meta name="twitter:image" content="https://alvinindra.github.io/bahasa-skills/images/bahasa-skills.png">
+  <meta name="twitter:image:alt" content="Cangkir kopi biru di samping tulisan “Bahasa Indonesia untuk agen AI” dan logo Claude Code, Antigravity, Codex, serta OpenCode.">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "url": "https://alvinindra.github.io/bahasa-skills/",
+      "name": "bahasa-skills | Skill bahasa Indonesia untuk agen AI",
+      "inLanguage": "id",
+      "primaryImageOfPage": "https://alvinindra.github.io/bahasa-skills/images/bahasa-skills.png",
+      "mainEntity": {
+        "@type": "SoftwareSourceCode",
+        "name": "bahasa-skills",
+        "description": "Paket skill untuk Claude Code, Antigravity, Codex, dan OpenCode agar bisa menulis dalam bahasa Indonesia yang bermutu dan bebas AI slop.",
+        "codeRepository": "https://github.com/alvinindra/bahasa-skills",
+        "license": "https://github.com/alvinindra/bahasa-skills/blob/main/LICENSE",
+        "author": { "@type": "Person", "name": "Alvin Indra" }
+      }
+    }
+  </script>
+
   <link rel="icon" href="images/ikon.png">
   <link rel="preload" as="font" href="fonts/newsreader.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="fonts/rethink.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=1.5.3">
+  <link rel="stylesheet" href="style.css?v=1.5.3-1">
   <link rel="stylesheet" href="motion.css?v=1.5.3">
-  <script src="main.js?v=1.5.3" defer></script>
+  <script src="main.js?v=1.5.3-1" defer></script>
   <script src="coffee.js?v=1.5.3" defer></script>
 </head>
 <body id="atas">
@@ -35,12 +75,12 @@
     <a class="github" href="https://github.com/alvinindra/bahasa-skills"><img src="images/github.svg" alt="" width="20" height="20">GitHub</a>
   </header>
   <main id="utama">
-    <section aria-labelledby="judul" class="hero">
+    <section aria-labelledby="ringkasan" class="hero">
       <div class="container intro">
-        <h1 id="judul">
+        <p id="judul" class="headline">
           <span class="line">Kapan<span class="space"> </span><span class="rest">pun kamu</span></span>
           <span class="line">sempat, kita <span class="marked">ngopi.<svg class="ink" aria-hidden="true" viewBox="0 0 260 30" preserveAspectRatio="none"><path pathLength="1" d="M3 25Q118 -3 253 11Q260 12 251 14L190 23"/></svg></span></span>
-        </h1>
+        </p>
         <div class="cup">
           <div class="saucer">
             <img width="1320" height="1320" src="images/ngopi.webp" alt="" fetchpriority="high">
@@ -56,7 +96,7 @@
           <p role="status">Spasi ditambahkan. Kata “ngopi” tetap.</p>
         </div>
         <div class="pitch">
-          <p>Lima skill untuk agen AI yang menulis dan menyunting dalam bahasa Indonesia.</p>
+          <h1 id="ringkasan">Lima skill untuk agen AI yang menulis dan menyunting dalam bahasa Indonesia.</h1>
           <a class="primary" href="#pasang">Pasang bahasa-skills<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
         </div>
       </div>
@@ -72,7 +112,7 @@
     <section class="collection container" id="paket" aria-labelledby="paket-title">
       <div class="section-heading">
         <h2 id="paket-title">Satu kopi, lima cara menulis.</h2>
-        <p>Bahasa Inti menjaga makna tulisanmu. Empat skill lain membantu agen menyesuaikan tulisan dengan pembacanya.</p>
+        <p>Bahasa Inti menjaga makna tulisanmu dan memangkas frasa klise khas AI. Empat skill lain membantu agen memilih ragam bahasa yang sesuai dengan pembaca.</p>
       </div>
       <div class="switches folders" role="group" aria-label="Pilih skill untuk melihat contoh">
         <button type="button" aria-controls="inti" aria-pressed="true">Bahasa Inti</button>

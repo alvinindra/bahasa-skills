@@ -30,7 +30,6 @@ edit.addEventListener("click", () => {
   title.classList.add("touched");
   title.classList.toggle("draft", !edited);
   space.textContent = edited ? " " : "";
-  title.setAttribute("aria-label", title.textContent.trim().replace(/\s+/g, " "));
   edit.nextElementSibling.textContent = edited
     ? "Spasi ditambahkan. Kata “ngopi” tetap."
     : "Draf awal. “Kapanpun” masih dirangkai.";

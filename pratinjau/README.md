@@ -24,6 +24,16 @@ Buka `http://127.0.0.1:4173/`. Tidak ada tahap kompilasi atau dependensi
 tambahan. Jika peramban tidak mengizinkan penyalinan, teks dipilih agar
 bisa disalin secara manual.
 
+## Gambar pratinjau tautan
+
+[Templat kartu](thumbnail.html) memakai huruf, warna, dan gambar dari situs.
+Untuk memperbaruinya, jalankan server dengan `--directory pratinjau`, buka
+`http://127.0.0.1:4173/thumbnail.html`, lalu ambil tangkapan layar area
+halaman berukuran 1200 × 630 piksel pada skala 1×. Simpan
+[gambar](laman/images/bahasa-skills.png) di `laman/images/` dalam format PNG. Jika gambarnya berubah,
+gunakan nama berkas baru dan perbarui URL di Open Graph, Twitter Card,
+dan JSON-LD agar aplikasi berbagi bisa mengambil gambar baru.
+
 ## Publikasi
 
 Hanya isi [laman](laman/index.html) yang diterbitkan ke akar cabang
