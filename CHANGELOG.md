@@ -4,6 +4,12 @@ All notable changes to bahasa-skills are documented here. This project follows [
 
 ## [Unreleased]
 
+## [2.0.1] - 2026-12-25
+
+### Fixed
+
+- `bahasa-seo` tidak lagi menambahkan manfaat yang tidak ada di bahan ke judul dan meta description, misalnya "agar tetap segar" pada artikel yang hanya membahas cara menyimpan.
+
 ## [2.0.0] - 2026-12-25
 
 ### Changed
