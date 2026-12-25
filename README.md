@@ -84,6 +84,8 @@ npx skills add alvinindra/bahasa-skills --skill bahasa-marketing
 
 **Tanpa Node.js.** Klon repo di folder mana pun, lalu salin folder yang diperlukan dari `skills/` ke folder skill agen, misalnya `~/.agents/skills/`.
 
+**Setelah memasang,** buka sesi baru di agen, lalu coba [contoh permintaan di awal](#coba-dengan-satu-permintaan). Untuk melihat skill yang dipasang lewat Skills CLI, jalankan `npx skills list` di folder proyek atau `npx skills list -g` untuk instalasi global.
+
 ### Pindah dari v1
 
 Mulai v2.0.0, `SKILL.md` di akar repo dihapus dan perannya dipindahkan ke `bahasa-inti`. Pengguna plugin Claude Code cukup memperbarui plugin, lalu memulai ulang Claude Code:
