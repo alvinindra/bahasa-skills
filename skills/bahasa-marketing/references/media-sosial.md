@@ -1,6 +1,6 @@
 # Media Sosial: Konvensi per Platform
 
-Semua larangan `bahasa-inti` dan aturan `bahasa-marketing` tetap berlaku. Berkas ini menambah konvensi format dan nada per platform di Indonesia.
+Semua [aturan dasar](aturan-dasar.md) dan aturan `bahasa-marketing` tetap berlaku. Berkas ini menambah konvensi format dan nada per platform di Indonesia.
 
 Contoh angka, masalah audiens, dan hasil di berkas ini adalah pola ilustratif, bukan data atau pengalaman yang boleh dilekatkan ke merek tanpa sumber.
 

@@ -4,6 +4,18 @@ All notable changes to bahasa-skills are documented here. This project follows [
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-25
+
+### Changed
+
+- **Perubahan besar:** `SKILL.md` di akar repo dihapus. Tabel arahnya pindah ke `bahasa-inti`, yang kini menangani tugas umum dan memilih skill kategori. Pengguna yang memasang lewat `git clone` perlu [memasang ulang](README.md#pindah-dari-v1).
+- Setiap skill bisa dipasang dan dipakai sendiri. Skill kategori membawa aturan dasar, rujukan ejaan, dan `periksa.py` tanpa bergantung pada `bahasa-inti` ([#3](https://github.com/alvinindra/bahasa-skills/issues/3)).
+- Pemasangan di Codex, OpenCode, dan Antigravity memakai Skills CLI, yang kini menemukan kelima skill dan hanya menyalin folder skill ([#2](https://github.com/alvinindra/bahasa-skills/issues/2)).
+
+### Added
+
+- `alat/sinkron.py` menyalin aturan dasar dari `bahasa-inti` ke skill kategori. Uji paket memeriksa kesamaan salinan dan memastikan rujukan tiap skill tidak keluar dari foldernya.
+
 ## [1.5.3] - 2026-12-17
 
 ### Fixed

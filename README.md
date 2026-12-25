@@ -32,8 +32,7 @@ Paket ini membantu menyunting tulisan, **bukan mendeteksi siapa penulisnya**. [P
 
 | Berkas | Untuk apa |
 |---|---|
-| [SKILL.md](SKILL.md) (akar) | Pemandu arah untuk klon lengkap. Pada instalasi plugin, deskripsi tiap skill membantu agen memilih panduan. |
-| [bahasa-inti](skills/bahasa-inti/SKILL.md) | Batas sumber, ragam, kata baku, padanan istilah, EYD V, [penyuntingan](skills/bahasa-inti/references/penyuntingan.md), [penerjemahan](skills/bahasa-inti/references/penerjemahan.md), dan [komunikasi kerja](skills/bahasa-inti/references/komunikasi-kerja.md). |
+| [bahasa-inti](skills/bahasa-inti/SKILL.md) | Pemandu arah ke skill kategori dan panduan tugas umum: [aturan dasar](skills/bahasa-inti/references/aturan-dasar.md), ragam, kata baku, padanan istilah, EYD V, [penyuntingan](skills/bahasa-inti/references/penyuntingan.md), [penerjemahan](skills/bahasa-inti/references/penerjemahan.md), dan [komunikasi kerja](skills/bahasa-inti/references/komunikasi-kerja.md). |
 | [periksa.py](skills/bahasa-inti/scripts/periksa.py) | Pemeriksa lokal: pola klise, kesalahan ejaan, judul, tagar, dan konsistensi sapaan. Python 3.8+, tanpa dependensi tambahan. |
 | [bahasa-marketing](skills/bahasa-marketing/SKILL.md) | Materi pemasaran: caption media sosial (Instagram, TikTok, X, LinkedIn, Facebook), iklan, email, tagline, brand voice. |
 | [bahasa-website](skills/bahasa-website/SKILL.md) | Teks situs dan antarmuka: UX writing, microcopy, tombol, pesan galat, halaman landing, produk, tentang kami, FAQ. |
@@ -52,51 +51,56 @@ claude plugin marketplace add alvinindra/bahasa-skills
 
 Lalu di sesi Claude Code jalankan `/plugin install bahasa-skills@bahasa-skills`.
 
-**Antigravity: instalasi global atau per proyek.** Antigravity mendukung format standar Agent Skills. Pasang secara global atau khusus workspace proyek:
-
-- *Global (tersedia untuk semua proyek di komputer):*
-  ```bash
-  mkdir -p "$HOME/.gemini/config/skills"
-  git clone https://github.com/alvinindra/bahasa-skills.git "$HOME/.gemini/config/skills/bahasa-skills"
-  ```
-- *Khusus proyek (workspace):*
-  ```bash
-  mkdir -p .agents/skills
-  git clone https://github.com/alvinindra/bahasa-skills.git .agents/skills/bahasa-skills
-  ```
-
-Lokasi global mengikuti [dokumentasi Antigravity](https://antigravity.google/docs/skills/). Jika paket sudah terpasang di `~/.gemini/antigravity/skills/` dan terbaca oleh Antigravity IDE, tidak perlu memasangnya dua kali.
-
-**Codex: instalasi global.** Codex menemukan `SKILL.md` di bawah `~/.agents/skills/`. Klon repo di sana agar pemandu dan skill kategori tersedia:
+**Codex, OpenCode, dan Antigravity: pasang lewat [Skills CLI](https://skills.sh/).** Perintah ini hanya menyalin folder skill, tanpa berkas penelitian, situs, atau uji. Butuh Node.js.
 
 ```bash
-mkdir -p "$HOME/.agents/skills"
-git clone https://github.com/alvinindra/bahasa-skills.git "$HOME/.agents/skills/bahasa-skills"
-```
-
-**OpenCode: instalasi global.** OpenCode juga memindai `~/.agents/skills/`, sehingga langkah yang sama di atas memasang paket untuk OpenCode. Untuk instalasi khusus proyek, klon ke `.agents/skills/` di dalam repo:
-
-```bash
-mkdir -p .agents/skills
-git clone https://github.com/alvinindra/bahasa-skills.git .agents/skills/bahasa-skills
-```
-
-Antigravity, Codex, dan OpenCode sama-sama membaca format `SKILL.md` dari direktori `.agents/skills/`. Untuk Claude Code tanpa plugin, salin folder skill yang diperlukan ke `.claude/skills/`; sertakan `bahasa-inti` karena skill kategori merujuk berkasnya.
-
-**Skills CLI.** Periksa dulu daftar skill yang ditemukan, lalu pasang:
-
-```bash
-npx skills add alvinindra/bahasa-skills --list
 npx skills add alvinindra/bahasa-skills
 ```
 
-Pilih paket `bahasa-skills` bila tersedia sebagai satu kesatuan. Jika memasang per kategori, sertakan `bahasa-inti` dan pertahankan susunan folder sejajar. Bila rujukan kategori tidak ikut tersedia, gunakan klon lengkap.
+CLI akan menanyakan skill dan agen yang dipilih. Untuk langsung memasang kelima skill di semua proyek, sebutkan agennya:
+
+```bash
+npx skills add alvinindra/bahasa-skills --skill "*" -g -a codex
+npx skills add alvinindra/bahasa-skills --skill "*" -g -a opencode
+npx skills add alvinindra/bahasa-skills --skill "*" -g -a antigravity
+```
+
+Codex dan OpenCode memakai folder yang sama (`~/.agents/skills/`), jadi cukup jalankan salah satu. Hilangkan `-g` untuk memasang di proyek yang sedang dibuka saja.
+
+**Pasang satu skill saja.** Setiap skill bisa dipakai sendiri, lengkap dengan aturan dasar dan pemeriksa otomatis:
+
+```bash
+npx skills add alvinindra/bahasa-skills --skill bahasa-marketing
+```
+
+| Kebutuhan | Skill |
+|---|---|
+| Satu skill ringkas untuk menyunting, menerjemahkan, dan komunikasi kerja | `bahasa-inti` |
+| Caption, iklan, dan email penawaran | `bahasa-marketing` |
+| Teks situs dan aplikasi | `bahasa-website` |
+| Artikel untuk mesin pencari | `bahasa-seo` |
+| Skripsi, jurnal, dan laporan riset | `bahasa-peneliti` |
+| Naskah campuran | Semuanya; `bahasa-inti` membantu memilih kategorinya |
+
+**Tanpa Node.js.** Klon repo di folder mana pun, lalu salin folder yang diperlukan dari `skills/` ke folder skill agen, misalnya `~/.agents/skills/`.
+
+### Pindah dari v1
+
+Mulai v2.0.0, `SKILL.md` di akar repo dihapus dan perannya dipindahkan ke `bahasa-inti`. Pengguna plugin Claude Code cukup memperbarui plugin. Jika sebelumnya memasang lewat `git clone`, hapus folder klon lama, lalu pasang ulang dengan perintah di atas:
+
+- Codex dan OpenCode: `~/.agents/skills/bahasa-skills`
+- Antigravity: `~/.gemini/config/skills/bahasa-skills`
+- Per proyek: `.agents/skills/bahasa-skills`
+
+Jika sebelumnya memakai Skills CLI, jalankan `npx skills remove bahasa-skills` (tambahkan `-g` untuk instalasi global) sebelum memasang ulang.
 
 ## Cara kerja
 
-Tentukan hasil yang diminta, lalu gunakan aturan inti dan satu kategori utama bila perlu. Misalnya, caption tentang riset mengikuti Marketing, tetapi abstrak riset mengikuti Peneliti. Untuk tugas campuran, ambil rujukan tambahan seperlunya. "Cek saja" menghasilkan daftar temuan; "cek dan perbaiki" menghasilkan temuan dan suntingan.
+Setiap skill kategori membawa salinan aturan dasar, jadi bisa bekerja sendiri. `bahasa-inti` menangani tugas umum dan mengarahkan ke kategori yang terpasang. Bila kategorinya tidak terpasang, tugas tetap dikerjakan dengan aturan dasar.
 
-Tanpa instalasi, buka klon ini di agen yang dapat membaca berkas lokal. Awali tugas dengan "Gunakan `SKILL.md` di akar paket bahasa-skills." Python hanya diperlukan untuk pemeriksa otomatis; panduan tetap bisa dipakai tanpa menjalankan skrip.
+Tentukan hasil yang diminta, lalu gunakan aturan dasar dan satu kategori utama bila perlu. Misalnya, caption tentang riset mengikuti Marketing, tetapi abstrak riset mengikuti Peneliti. Untuk tugas campuran, ambil rujukan tambahan seperlunya. "Cek saja" menghasilkan daftar temuan; "cek dan perbaiki" menghasilkan temuan dan suntingan.
+
+Tanpa instalasi, buka klon ini di agen yang dapat membaca berkas lokal. Awali tugas dengan "Gunakan `skills/bahasa-inti/SKILL.md`." Python hanya diperlukan untuk pemeriksa otomatis; panduan tetap bisa dipakai tanpa menjalankan skrip.
 
 ## Pemeriksa otomatis
 
@@ -133,12 +137,12 @@ Seluruh sumber terdokumentasi di [sumber/](sumber/). Garis besarnya:
 
 ```
 bahasa-skills/
-├── SKILL.md                  # pemandu arah (router) untuk semua tugas bahasa Indonesia
 ├── .claude-plugin/           # manifest plugin & marketplace
+├── alat/                     # skrip penyalin aturan dasar
 ├── assets/                   # thumbnail repo
 ├── pratinjau/laman/          # situs statis dan contoh interaktif
 ├── skills/
-│   ├── bahasa-inti/          # SKILL.md + references/ + scripts/periksa.py
+│   ├── bahasa-inti/          # pemandu arah + sumber aturan dasar + scripts/periksa.py
 │   ├── bahasa-marketing/     # SKILL.md + references/ (media sosial, copywriting)
 │   ├── bahasa-website/       # SKILL.md + references/ (UX writing, halaman situs)
 │   ├── bahasa-seo/           # SKILL.md + references/ (riset kata kunci, on-page)
@@ -152,5 +156,7 @@ bahasa-skills/
 ```
 
 ## Pemeliharaan
+
+Aturan dasar, rujukan ejaan, dan `periksa.py` di skill kategori adalah salinan dari `bahasa-inti`. Sunting hanya di `skills/bahasa-inti/`, lalu jalankan `python3 alat/sinkron.py`. Uji paket gagal jika ada salinan yang berbeda.
 
 Jika ragu pada satu lema, periksa makna dan label ragamnya di KBBI. Lihat [catatan keandalan](sumber/ai-slop.md) untuk batas bukti pola klise dan [riwayat perubahan](CHANGELOG.md) untuk pembaruan paket.

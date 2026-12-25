@@ -11,7 +11,7 @@ Tingkat temuan:
   KERAS   melanggar kaidah atau aturan paket. Perbaiki bila berlaku pada naskah.
   TINJAU  butuh penilaian. Sah bila ada alasannya; ubah bila hanya kebiasaan.
 
-Kode mengikuti sepuluh kelompok pola di SKILL.md (L1 sampai L10), ditambah
+Kode mengikuti sepuluh kelompok pola di aturan-dasar.md (L1 sampai L10), ditambah
 EJ (ejaan dan kata baku), TB (tata bahasa), KS (konsistensi), dan PG (pola
 pengganti). Teks di dalam backtick dan blok kode dilewati. Temuan di dalam
 petikan berpasangan sebaris dan teks beku hanya perlu ditinjau.
