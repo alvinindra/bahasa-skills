@@ -2,7 +2,7 @@
 
 Contoh ini disusun bersama GPT-6.3 Astra pada 17 Desember 2026 untuk memperagakan cara memakai paket. Prompt, hasil, dan catatan sudah disunting untuk pembaca. Semua produk dan data contoh bersifat fiktif. Ini bukan rekaman percobaan buta, pengukuran model, atau bagian dari [studi v1.4.0](penelitian/laporan.md).
 
-Jika paket sudah terpasang, coba teks pada bagian **Permintaan**. Jika bekerja langsung dari klon, awali dengan "Gunakan `SKILL.md` di akar bahasa-skills dan ikuti rujukan yang sesuai." Bagian **Yang diperiksa** adalah panduan penilaian bagi pembaca, bukan bagian jawaban yang harus dihasilkan.
+Jika paket sudah terpasang, coba teks pada bagian **Permintaan**. Jika bekerja langsung dari klon, awali dengan "Gunakan `skills/bahasa-inti/SKILL.md` dan ikuti rujukan yang sesuai." Bagian **Yang diperiksa** adalah panduan penilaian bagi pembaca, bukan bagian jawaban yang harus dihasilkan.
 
 ## 1. Sunting ejaan saja
 

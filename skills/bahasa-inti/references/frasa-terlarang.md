@@ -209,7 +209,7 @@ Catatan untuk pengguna (asumsi, klaim yang belum bersumber) sah, asal singkat da
 - **Bold**: hanya untuk yang benar-benar harus ditemukan saat memindai; bukan tiap istilah.
 - **Bullet**: hanya untuk daftar sejati (langkah, opsi, spesifikasi). Argumen dan cerita ditulis sebagai prosa.
 - **Pola bullet "istilah tebal + titik dua + penjelasan" yang berulang**: tanda kerangka yang dipaksa jadi tulisan.
-- **Emoji**: bukan butir daftar, bukan hiasan penutup kalimat. Emoji penanda yang lazim di genrenya (📍 alamat, 🕒 jam buka) boleh. Aturan medium sosial: lihat skill `bahasa-marketing`.
+- **Emoji**: bukan butir daftar, bukan hiasan penutup kalimat. Emoji penanda yang lazim di genrenya (📍 alamat, 🕒 jam buka) boleh. Aturan medium sosial: lihat skill `bahasa-marketing` bila tersedia.
 - **Tanda pisah (—)**: EYD V mengizinkannya untuk mengapit keterangan dan untuk rentang. Gaya paket mengutamakan koma atau kurung untuk sisipan dan *sampai* untuk rentang dalam prosa resmi atau konsultatif. Jangan mengubah kutipan dan format sitasi.
 - **Subjudul bertingkat untuk teks pendek**: buang bila tidak membantu navigasi. Pertahankan pada petunjuk, FAQ, dan format wajib.
 - **Garis pemisah (`---`) antarseksi**: buang kecuali format medium menuntutnya.

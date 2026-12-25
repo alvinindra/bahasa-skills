@@ -1,7 +1,8 @@
-"""Uji rujukan untuk klon lengkap dan instalasi satu kategori bersama Inti."""
+"""Uji rujukan paket dan kemandirian setiap skill."""
 
 import json
 import re
+import sys
 import unittest
 from pathlib import Path
 
@@ -9,6 +10,9 @@ from pathlib import Path
 AKAR = Path(__file__).resolve().parent.parent
 SKILLS = AKAR / "skills"
 INTI = SKILLS / "bahasa-inti"
+sys.path.insert(0, str(AKAR / "alat"))
+
+import sinkron
 
 
 def rujukan_lokal(berkas):
@@ -21,22 +25,27 @@ def rujukan_lokal(berkas):
 
 class Paket(unittest.TestCase):
     def test_pemandu_menjangkau_semua_skill(self):
-        tujuan = set(rujukan_lokal(AKAR / "SKILL.md"))
-        self.assertIn(INTI / "SKILL.md", tujuan)
+        self.assertFalse((AKAR / "SKILL.md").exists(),
+                         "SKILL.md di akar membuat Skills CLI menyalin seluruh repo")
+        pemandu = (INTI / "SKILL.md").read_text(encoding="utf-8")
         for panduan in SKILLS.glob("*/SKILL.md"):
             with self.subTest(panduan=panduan):
-                self.assertIn(panduan, tujuan)
+                self.assertIn(panduan.parent / "references" / "aturan-dasar.md", set(rujukan_lokal(panduan)))
                 if panduan.parent != INTI:
-                    self.assertIn(INTI / "SKILL.md", set(rujukan_lokal(panduan)))
+                    self.assertIn(f"`{panduan.parent.name}`", pemandu)
 
-    def test_rujukan_instalasi_parsial(self):
+    def test_setiap_skill_mandiri(self):
         for berkas in SKILLS.rglob("*.md"):
-            kategori = SKILLS / berkas.relative_to(SKILLS).parts[0]
+            skill = SKILLS / berkas.relative_to(SKILLS).parts[0]
             for tujuan in rujukan_lokal(berkas):
                 with self.subTest(berkas=berkas, tujuan=tujuan):
                     self.assertTrue(tujuan.is_file(), "Berkas rujukan tidak ditemukan")
-                    self.assertTrue(kategori in tujuan.parents or INTI in tujuan.parents,
-                                    "Rujukan perlu skill lain di luar kategori dan Inti")
+                    self.assertIn(skill, tujuan.parents, "Rujukan keluar dari folder skill")
+
+    def test_salinan_aturan_dasar_sama(self):
+        self.assertEqual({INTI.name, *sinkron.KATEGORI}, {p.parent.name for p in SKILLS.glob("*/SKILL.md")})
+        berbeda = [str(tujuan) for tujuan, _ in sinkron.salinan_berbeda()]
+        self.assertEqual(berbeda, [], "Sunting di bahasa-inti, lalu jalankan python3 alat/sinkron.py")
 
     def test_rujukan_paket_lengkap(self):
         for berkas in AKAR.glob("*.md"):

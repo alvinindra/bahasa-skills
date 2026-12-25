@@ -8,7 +8,7 @@ Prinsip Ivan Lanin: padanan yang baik itu maknanya tepat, bentuknya ringkas, kon
 2. Status **TUMBUH** → pakai di ragam resmi/konsultatif; di ragam santai boleh tetap istilah asing (*miring*) bila padanan terasa kaku bagi audiens.
 3. Status **KHUSUS** → pertimbangkan kebiasaan pembaca. *Peladen* bisa lebih tepat untuk pembaca yang memang memakai istilah itu.
 4. Istilah asing yang belum terserap → tulis *miring* bila medium mendukung. Yang sudah diserap (akun, konten, fitur, hoaks) → tegak. Jangan memiringkan nama diri atau merek.
-5. Ranah niaga digital punya pinjaman ternaturalisasi (*checkout, cashback, e-wallet, DM, scan QRIS*); di konten pemasaran santai, memaksakan padanan justru mengganggu. Lihat aturan campur kode di `bahasa-marketing`.
+5. Ranah niaga digital punya pinjaman ternaturalisasi (*checkout, cashback, e-wallet, DM, scan QRIS*); di konten pemasaran santai, memaksakan padanan justru mengganggu. Lihat aturan campur kode di `bahasa-marketing` bila tersedia.
 6. Ragu? Periksa PASTI (pasti.kemendikdasmen.go.id) atau KBBI; jangan mengarang padanan sendiri.
 
 ## LAZIM: pilihan awal

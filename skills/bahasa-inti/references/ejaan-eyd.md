@@ -109,7 +109,7 @@ Verba tunggal hampir selalu lebih kuat:
 
 melakukan analisis → menganalisis · melakukan penelitian → meneliti · melakukan pembayaran → membayar · melakukan pengecekan → memeriksa · memberikan penjelasan → menjelaskan · memberikan dukungan → mendukung · mengadakan pertemuan → bertemu · membuat keputusan → memutuskan · mengalami peningkatan → naik · mengalami penurunan → turun · bersifat sementara → sementara.
 
-(Ragam ilmiah kadang menuntut nominalisasi, lihat `bahasa-peneliti`; untuk konten umum, verba tunggal.)
+(Ragam ilmiah kadang menuntut nominalisasi, lihat `bahasa-peneliti` bila tersedia; untuk konten umum, verba tunggal.)
 
 ## 10. Catatan pemeliharaan
 
