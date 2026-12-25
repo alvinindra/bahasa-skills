@@ -43,6 +43,8 @@ Baca [aturan dasar](references/aturan-dasar.md) untuk mode, batas bahan, dan pem
 
 Angka panjang di bawah adalah **patokan redaksi**, bukan batas resmi Google. Tampilan bergantung pada lebar perangkat. Judul dan cuplikan yang tampil bisa berbeda dari usulan penulis.
 
+**Judul dan deskripsi hanya memuat isi yang ada di bahan.** Jangan menambahkan manfaat untuk mengisi ruang. Bahan yang hanya menyebut langkah tidak mendukung janji hasil, misalnya panduan mengisi formulir pajak dengan "agar bebas denda" atau "cepat dan mudah". Jika ruangnya tersisa, sebut langkah atau cakupan yang memang dibahas.
+
 | Elemen | Aturan |
 |---|---|
 | Title tag | Ringkas, unik, topik jelas di depan bila wajar. Sekitar 50–60 karakter bisa dipakai untuk draf; jangan pangkas informasi penting hanya untuk lolos hitungan. |
@@ -88,7 +90,7 @@ Setelah Pemeriksaan Wajib di aturan dasar:
 
 1. Apakah pembaca segera menemukan jawaban atau syarat untuk mendapatkannya?
 2. Apa yang bisa dilakukan pembaca setelah membaca?
-3. Judul dan deskripsi akurat, ringkas, serta memenuhi batas yang diminta penerbit?
+3. Judul dan deskripsi akurat, tanpa manfaat yang tidak disebut di bahan, ringkas, serta memenuhi batas yang diminta penerbit?
 4. Heading berurut logis, tak lompat level, tak dijejali kata kunci, satu gaya kapital?
 5. Tak ada paragraf yang bisa dihapus tanpa kehilangan informasi?
 6. Apakah klaim, terutama angka, tanggal, peraturan, dan pengalaman pribadi, punya dasar yang boleh dipakai?
