@@ -75,7 +75,7 @@ npx skills add alvinindra/bahasa-skills --skill bahasa-marketing
 
 | Kebutuhan | Skill |
 |---|---|
-| Satu skill ringkas untuk menyunting, menerjemahkan, dan komunikasi kerja | `bahasa-inti` |
+| Satu skill serbaguna untuk menyunting, menerjemahkan, dan komunikasi kerja | `bahasa-inti` |
 | Caption, iklan, dan email penawaran | `bahasa-marketing` |
 | Teks situs dan aplikasi | `bahasa-website` |
 | Artikel untuk mesin pencari | `bahasa-seo` |
@@ -86,7 +86,14 @@ npx skills add alvinindra/bahasa-skills --skill bahasa-marketing
 
 ### Pindah dari v1
 
-Mulai v2.0.0, `SKILL.md` di akar repo dihapus dan perannya dipindahkan ke `bahasa-inti`. Pengguna plugin Claude Code cukup memperbarui plugin. Jika sebelumnya memasang lewat `git clone`, hapus folder klon lama, lalu pasang ulang dengan perintah di atas:
+Mulai v2.0.0, `SKILL.md` di akar repo dihapus dan perannya dipindahkan ke `bahasa-inti`. Pengguna plugin Claude Code cukup memperbarui plugin, lalu memulai ulang Claude Code:
+
+```bash
+claude plugin marketplace update bahasa-skills
+claude plugin update bahasa-skills@bahasa-skills
+```
+
+Jika sebelumnya memasang lewat `git clone`, hapus folder klon lama, lalu pasang ulang dengan perintah di atas:
 
 - Codex dan OpenCode: `~/.agents/skills/bahasa-skills`
 - Antigravity: `~/.gemini/config/skills/bahasa-skills`
@@ -143,10 +150,10 @@ bahasa-skills/
 ├── pratinjau/laman/          # situs statis dan contoh interaktif
 ├── skills/
 │   ├── bahasa-inti/          # pemandu arah + sumber aturan dasar + scripts/periksa.py
-│   ├── bahasa-marketing/     # SKILL.md + references/ (media sosial, copywriting)
-│   ├── bahasa-website/       # SKILL.md + references/ (UX writing, halaman situs)
-│   ├── bahasa-seo/           # SKILL.md + references/ (riset kata kunci, on-page)
-│   └── bahasa-peneliti/      # SKILL.md + references/ (kalimat akademik, struktur & sitasi)
+│   ├── bahasa-marketing/     # panduan media sosial dan copywriting + salinan aturan dasar
+│   ├── bahasa-website/       # panduan UX writing dan halaman situs + salinan aturan dasar
+│   ├── bahasa-seo/           # panduan kata kunci dan on-page + salinan aturan dasar
+│   └── bahasa-peneliti/      # panduan kalimat akademik dan sitasi + salinan aturan dasar
 ├── sumber/                   # dokumentasi rujukan riset
 ├── tests/                    # uji paket dan pemeriksa otomatis
 ├── penelitian/               # studi v1.4.0 beserta data dan pemeriksa beku
