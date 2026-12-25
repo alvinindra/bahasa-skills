@@ -379,6 +379,7 @@ del { text-decoration-thickness: .042em; }
 .platforms button[aria-pressed="true"] { box-shadow: inset 0 0 0 1.5px var(--color-accent); color: var(--color-deep); background-color: var(--color-paper); }
 .instructions h3 { font-size: clamp(2rem, 3vw, 3rem); letter-spacing: -.035em; }
 .instructions p { margin-block: var(--space-md) var(--space-lg); color: var(--color-ink-2); }
+.instructions p a { color: var(--color-deep); text-decoration: underline; }
 .command {
   display: flex;
   align-items: flex-start;
